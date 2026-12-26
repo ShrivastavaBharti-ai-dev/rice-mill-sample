@@ -79,7 +79,7 @@ figcaption{display:none}
 /* day cards: the phone's own swipe, no script moves them */
 .deck{--h:clamp(238px,calc(100svh - 458px),330px);display:flex;gap:12px;margin-top:11px;padding:1px var(--side) 0;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
 .deck::-webkit-scrollbar{display:none}
-.day{position:relative;flex:0 0 calc(100% - 34px);height:var(--h);min-height:238px;container-type:size;scroll-snap-align:center;scroll-snap-stop:always;color:#fff}
+.day{position:relative;border-radius:34px;flex:0 0 calc(100% - 34px);height:var(--h);min-height:238px;container-type:size;scroll-snap-align:center;scroll-snap-stop:always;color:#fff}
 /* only the picture is clipped, never the button in its corner: otherwise a hairline shows between them on phones with uneven pixels */
 .frame{position:absolute;inset:0;border-radius:34px;overflow:hidden;overflow:clip;background:linear-gradient(#8E84A8,#2A2338)}.cut .frame{border-top-right-radius:0}
 .pic{position:absolute;inset:0 -7%;background-size:100% 100%}
