@@ -192,7 +192,7 @@ dialog .pair{margin:4px 0 0}
 .hint{display:flex;align-items:center;gap:8px;margin:12px 0 0;padding:9px 14px 9px 11px;border-radius:20px;background:#EDF8C4;font-size:14.5px;line-height:1.35;font-weight:600}.hint.amber{background:var(--amber);color:var(--amber-ink)}.hint .ic{width:18px;height:18px;stroke-width:2.4}
 .news{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:0 13px;margin:2px var(--side) 18px;padding:14px;border-radius:30px;background:var(--amber);color:var(--amber-ink)}.news .soft{color:inherit}
 .news div{grid-column:span 2;display:flex;gap:8px;margin-top:13px}.news button{display:flex;align-items:center;justify-content:center;gap:7px;flex:1 1 auto;min-height:46px;padding:0 14px;border-radius:23px;background:#fff;color:var(--ink);font-size:15px;font-weight:600}.news .ic{width:19px;height:19px}.news>.dot{color:inherit}
-.made li{padding:12px 0 6px}.made li span{display:flex;justify-content:space-between;gap:12px;font-weight:600}.made b{font-size:18px;letter-spacing:-.025em}.made .caps{margin-top:7px}.made .caps i{max-width:none}
+.made li{padding:12px 0 6px}.made li span{display:flex;justify-content:space-between;gap:12px;font-weight:600}.made b{font-size:18px;letter-spacing:-.025em}.made .caps{margin-top:7px}.made .caps i,.caps.long i{max-width:none}.list li:has(.marks){flex-wrap:wrap}.marks{flex:0 0 100%;margin-top:-7px;padding-left:55px}.marks .caps{margin:0}.all+.foot{margin-top:-12px}.mine{padding:16px var(--side) 0}.mine .all{margin:0}
 .all{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:10px 0 24px;padding:13px 20px;border-radius:26px;background:var(--lav);font-weight:600}.all b{font-size:25px;line-height:1.2;letter-spacing:-.035em}.all small{font-size:14.5px;font-weight:600;letter-spacing:0}
 /* facts that follow each other share one card */
 .all:has(+.all){margin-bottom:0;border-radius:26px 26px 0 0}.all+.all{margin-top:0;border-radius:0 0 26px 26px;border-top:1px solid var(--lav-2)}.all+.all:has(+.all){border-radius:0}.all:has(+.all) b,.all+.all b{font-size:19px;letter-spacing:-.025em}
@@ -234,7 +234,7 @@ nav{overflow-x:clip;position:sticky;bottom:0;z-index:4;padding:9px 14px max(14px
 .io{flex:none;min-width:70px;min-height:46px;padding:0 17px;border-radius:23px;background:var(--lav);font-weight:700;text-align:center}.io.lime{background:var(--lime)}
 .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:13px}
 .fin{padding:26px 28px 0;text-align:center}.fin .dot{width:84px;height:84px;margin:0 auto 14px}.fin .dot .ic{width:42px;height:42px;stroke-width:2.6;stroke-dasharray:24;animation:draw .45s var(--ease) .1s backwards}@keyframes draw{from{stroke-dashoffset:24}}.fin p{margin-top:5px;font-size:16px}
-.after{padding:8px var(--side) 0}.after .pair{width:100%;margin:12px 0 0}.after .bubble{margin-top:0}.hint+table{margin-top:8px}.after .hint+.shots{margin-top:14px}.after .box{margin-top:14px}.after u{display:block;margin-top:9px;text-decoration:none;color:#4A5A00}
+.after{padding:8px var(--side) 0}.after .pair{width:100%;margin:12px 0 0}.after .bubble{margin-top:0}.hint+table{margin-top:8px}.after .hint+.shots{margin-top:14px}.after .box,.after>:is(.stamp,.list):first-child{margin-top:14px}.after u{display:block;margin-top:9px;text-decoration:none;color:#4A5A00}
 .plain{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:46px;padding:0 13px;font-weight:600;color:var(--lav-ink)}.plain .ic{width:19px;height:19px}.plain.wide{width:100%;margin-top:22px;border-radius:23px;background:var(--ground)}
 .links{display:flex;flex-wrap:wrap;justify-content:center;gap:0 4px}
 #desk>.go{margin-top:22px}:is(.facts,.after)+.go{width:calc(100% - 2*var(--side));margin-inline:var(--side)}.box .go{width:100%;margin:16px 0 0}#send{position:sticky;bottom:14px;z-index:2;box-shadow:0 0 0 7px var(--ground)}
@@ -317,7 +317,7 @@ dialog .go{width:100%;margin:18px 0 0}dialog h3{margin:20px 0 10px;font-size:16p
   .deck{--h:clamp(238px,calc(100vh - 510px),322px)}
 }
 /* two decimals need room: old folding phones, and phones set to the largest display size */
-@media(max-width:300px){:is(.stack,.after,dialog) .pair .num{font-size:19px}:is(.stack,.after,dialog) .pair:has(.gap)>.neck+span{padding-left:31px}table,thead th{font-size:13px}td,thead th{padding-left:5px}.kinds tr{display:grid;grid-template-columns:repeat(3,1fr)}.kinds thead td{display:none}.kinds tbody th{grid-column:1/-1;padding-bottom:0;border-bottom:0}#strip{gap:8px}#strip>:first-child{overflow:hidden;text-overflow:ellipsis}#strip button{flex:none}.gap{padding:0 6px;font-size:14px}.flow b{font-size:14px}.nil{gap:5px}.nil span{padding:0 9px}.row .lbl{font-size:14.5px}.form.solo .v.tiny{font-size:27px}.flow span{font-size:12.5px}.wait{flex-wrap:wrap}}
+@media(max-width:300px){:is(.stack,.after,dialog) .pair .num{font-size:19px}:is(.stack,.after,dialog) .pair:has(.gap)>.neck+span{padding-left:31px}table,thead th{font-size:13px}td,thead th{padding-left:5px}.kinds tr{display:grid;grid-template-columns:repeat(3,1fr)}.kinds thead td{display:none}.kinds tbody th{grid-column:1/-1;padding-bottom:0;border-bottom:0}#strip{gap:8px}#strip>:first-child{overflow:hidden;text-overflow:ellipsis}#strip button{flex:none}.gap{padding:0 6px;font-size:14px}.flow b{font-size:14px}.nil{gap:5px}.nil span{padding:0 9px}.row .lbl{font-size:14.5px}.row .unit{padding:0 5px;font-size:13px}.form.solo .v.tiny{font-size:27px}.flow span{font-size:12.5px}.wait{flex-wrap:wrap}}
 @media(max-width:389px){#family .brand span{display:none}}
 @media(max-width:345px){
   :root{--side:16px}h1{font-size:29px}.num{font-size:27px}h2{font-size:19px}
@@ -364,6 +364,9 @@ dialog .go{width:100%;margin:18px 0 0}dialog h3{margin:20px 0 10px;font-size:16p
   <symbol id="i-x" viewBox="0 0 24 24"><path d="M6.500 6.500l11 11M17.500 6.500l-11 11"/></symbol>
   <symbol id="i-grain" viewBox="0 0 24 24"><path d="M12 21V10M12 10c-2.200-1.500-2.200-4.500 0-7 2.200 2.500 2.200 5.500 0 7zM12 15.200c-2.900.3-4.800-1.300-5.200-4.300 2.900-.2 4.900 1.300 5.200 4.300zM12 15.200c2.900.3 4.800-1.300 5.200-4.300-2.900-.2-4.900 1.300-5.200 4.300z"/></symbol>
   <symbol id="i-lab" viewBox="0 0 24 24"><path d="M9.500 3.500h5M10.400 3.500v6L5.200 18.100c-.8 1.400.1 2.700 1.600 2.700h10.400c1.500 0 2.400-1.300 1.600-2.700L13.600 9.500v-6M7.700 14.800h8.600"/></symbol>
+ <symbol id="i-box" viewBox="0 0 24 24"><path d="M4 8.300 12 4l8 4.300v8L12 20.500l-8-4.200zM4 8.300l8 4.200 8-4.200M12 12.500v8M8 6.200l8 4.200"/></symbol>
+  <symbol id="i-beam" viewBox="0 0 24 24"><path d="M4.500 20.500V8.500L12 4l7.500 4.500v12M4.500 8.500h15M4.500 8.500l5 4.500M19.500 8.500l-5 4.500M2.800 20.500h3.400M17.800 20.500h3.400M12 4v4.500"/></symbol>
+  <symbol id="i-bus" viewBox="0 0 24 24"><path d="M6.200 17H4V6.500C4 5.400 4.900 4.500 6 4.500h12c1.100 0 2 .9 2 2V17h-2.200M9.800 17h4.400M4 11.300h16M12 4.500v6.800"/><circle cx="8" cy="17.500" r="1.900"/><circle cx="16" cy="17.500" r="1.900"/></symbol>
   <symbol id="i-bill" viewBox="0 0 24 24"><path d="M6 3.500h12v17l-2.400-1.700-1.800 1.700-1.800-1.700-1.800 1.700-1.800-1.700L6 20.500zM9.300 8.300h5.400M9.300 12.300h5.400"/></symbol>
   <symbol id="i-cam" viewBox="0 0 24 24"><path d="M4.600 7.500h2.900L9.100 5h5.800l1.600 2.500h2.900c.9 0 1.600.7 1.600 1.600v8.300c0 .9-.7 1.600-1.600 1.600H4.600C3.700 19 3 18.300 3 17.400V9.100c0-.9.7-1.600 1.600-1.600z"/><circle cx="12" cy="13" r="3.400"/></symbol>
   <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5.500v13M5.500 12h13"/></symbol>
@@ -432,15 +435,10 @@ const W = {
   sofar: ['Today so far', 'आज अभी तक'], upTo: x => [`So far, up to ${x[0]}`, `${x[1]} तक का हिसाब`], eveAt: x => [`So far, sent at ${x[0]}`, `अभी तक का हिसाब, ${x[1]} भेजा`], thanDay: ['last day shift', 'पिछली डे शिफ्ट'],
   nightOn: ['The night shift runs next', 'अब नाइट शिफ्ट चलेगी'], fullAt: ['The complete account comes at about 8 am.', 'पूरा हिसाब सुबह करीब 8 बजे आएगा।'], striped: ['Striped: this day is not closed yet.', 'धारी वाला: यह दिन अभी बंद नहीं हुआ।'],
 
-  plants: [['Old plant', 'पुराना प्लांट'], ['New plant', 'नया प्लांट']], both: ['Both plants', 'दोनों प्लांट'], shift: [['Day shift', 'डे शिफ्ट'], ['Night shift', 'नाइट शिफ्ट']], together: ['Together', 'कुल'],
-  ranOf: m => [`They ran ${dur(m)[0]} of 40`, `40 में से ${long(m)[1]} चले`], ranNow: m => [`They ran ${dur(m)[0]} so far`, `अभी तक ${long(m)[1]} चले`], ran1: ['ran, out of 20 hours', 'चला, 20 घंटे में से'], ran2: ['ran so far', 'अभी तक चला'],
-  stood: (m, one, ok) => [`${ok ? 'Only stopped' : 'Stopped'} for ${dur(m)[0]}`, `${ok ? 'सिर्फ ' : ''}${long(m)[1]} बंद ${one ? 'रहा' : 'रहे'}`], noStops: ['It never stopped', 'एक बार भी बंद नहीं हुआ'], stoodFor: (p, m) => [`${p[0]} stopped for ${dur(m)[0]}`, `${p[1]} ${long(m)[1]} बंद रहा`], mostly: (w, m) => [`Mostly: ${w[0].toLowerCase()}, ${dur(m)[0]}`, `सबसे ज्यादा: ${w[1]}, ${long(m)[1]}`],
+  plants: [['Old plant', 'पुराना प्लांट'], ['New plant', 'नया प्लांट']], both: ['Both plants', 'दोनों प्लांट'], shift: [['Day shift', 'डे शिफ्ट'], ['Night shift', 'नाइट शिफ्ट']], together: ['Together', 'कुल'], ran1: ['ran, out of 20 hours', 'चला, 20 घंटे में से'], ran2: ['ran so far', 'अभी तक चला'], stoodFor: (p, m) => [`${p[0]} stopped for ${dur(m)[0]}`, `${p[1]} ${long(m)[1]} बंद रहा`], mostly: (w, m) => [`Mostly: ${w[0].toLowerCase()}, ${dur(m)[0]}`, `सबसे ज्यादा: ${w[1]}, ${long(m)[1]}`],
   stands: (p, a) => [`${p[0]} stopped at ${a[0]}`, `${p[1]} ${a[1]} से बंद है`], qStop: p => [`Why did the ${p[0].toLowerCase()} stop for so long?`, `${p[1]} इतनी देर बंद क्यों रहा?`], qStand: p => [`Why is the ${p[0].toLowerCase()} not running?`, `${p[1]} बंद क्यों है?`],
   why: [['No power', 'बिजली नहीं'], ['Machine problem', 'मशीन खराब'], ['No paddy', 'धान नहीं'], ['Storage bin full', 'टापा भर गया'], ['No printed bags', 'छपी बोरी नहीं'], ['No labour', 'लेबर नहीं'], ['Planned work', 'पहले से तय काम'], ['Something else', 'कुछ और']], noWhy: ['Reason not given yet', 'कारण अभी नहीं बताया'], shortStop: ['Short stop', 'थोड़ी देर रुका'],
   machines: [['Husker', 'हस्कर'], ['Polisher', 'पॉलिशर'], ['Silky', 'सिल्की'], ['Sortex', 'सॉर्टेक्स'], ['Belt', 'बेल्ट'], ['Motor', 'मोटर'], ['Another machine', 'दूसरी मशीन']], broke: x => [`${x[0]} problem`, `${x[1]} खराब`],
-  sees: [['the electrician', 'बिजली मिस्त्री'], ['the foreman', 'फोरमैन'], ['the head supervisor', 'हेड सुपरवाइजर'], ['the labour in-\u2060charge', 'लेबर इंचार्ज'], ['the bag in-\u2060charge', 'बारदाना इंचार्ज'], ['the labour contractor', 'लेबर ठेकेदार'], ['the foreman', 'फोरमैन'], ['the foreman', 'फोरमैन']], seesTo: x => [`For ${x[0]}`, `${x[1]} देखेंगे`],
-  lostBy: ['What stopped it', 'किस वजह से बंद रहा'], times: n => [n > 1 ? `${n} times` : 'Once', `${n} बार`], ranRow: ['Ran', 'चला'], polishers: ['Polishers', 'पॉलिशर'], onOff: [['Off', 'बंद'], ['On', 'चालू']], riceFilled: ['Rice filled', 'चावल भरा'], byShift: ['By shift', 'शिफ्ट के हिसाब से'],
-  handed: (p, a, b) => [`${p[0]}: handed over at ${a[0]}, ${b ? `seen at ${b[0]}` : 'not seen yet'}`, `${p[1]}: ${a[1]} हैंडओवर, ${b ? `${b[1]} देख लिया` : 'अभी देखा नहीं'}`], odds: [['A strange sound', 'अजीब आवाज'], ['Smell or heat', 'गंध या गर्मी'], ['A loose belt', 'बेल्ट ढीला'], ['A leak or dust', 'लीकेज या धूल'], ['More broken rice', 'ब्रोकन ज्यादा'], ['Something else', 'कुछ और']], notNormal: ['Not normal', 'जो ठीक नहीं'], dayNight: ['The mill runs in two shifts of ten hours each. Stops under five minutes need no reason.', 'मिल दस-दस घंटे की दो शिफ्ट में चलती है। पाँच मिनट से कम रुकने पर कारण नहीं पूछा जाता।'],
 
   cut: n => pl(n, `${f(n)} bag of paddy cut`, `${f(n)} bags of paddy cut`, `${f(n)} बोरी धान कटा`, `${f(n)} बोरी धान कटा`),
   more: (n, b) => [`${f(n)} more than ${b[0]}`, `${b[1]} से ${f(n)} ज्यादा`], less: (n, b) => [`${f(n)} fewer than ${b[0]}`, `${b[1]} से ${f(n)} कम`], same: b => [`Same as ${b[0]}`, `${b[1]} जितना ही`],
@@ -469,11 +467,11 @@ const W = {
 
   week: ['Last 7 days', 'पिछले 7 दिन'], weekOf: ['Bags of paddy cut', 'कटी हुई बोरी'],
   toPay: ['Still to pay', 'देना बाकी'], payHead: n => n ? [`${rs(n)} to pay`, `${rs(n)} देने हैं`] : ['Nothing to pay', 'कुछ देना बाकी नहीं'],
-  bills: (n, p) => [`${n} paddy ${n === 1 ? 'bill' : 'bills'} unpaid, ${p} paid`, `धान के ${n} बिल बाकी, ${p} चुकाए`], unpaidTitle: ['Unpaid paddy bills', 'धान के बाकी बिल'],
+  bills: (n, p) => [`${n} ${n === 1 ? 'bill' : 'bills'} unpaid, ${p} paid`, `${n} बिल बाकी, ${p} चुकाए`], unpaidTitle: ['Unpaid bills', 'बाकी बिल'],
   ago: n => n ? pl(n, `${n} day old`, `${n} days old`, `${n} दिन पुराना`, `${n} दिन पुराना`) : ['Came today', 'आज आया'],
   got: ['Money received', 'आया हुआ पैसा'], branSale: ['Bran sale', 'ब्रान की बिक्री'], brokenSale: ['Broken rice sale', 'ब्रोकन की बिक्री'], noneGot: ['No money came in', 'कोई पैसा नहीं आया'],
   coming: ['Tonight and tomorrow', 'आज रात और आने वाला कल'], comingPast: ['Planned for the next day', 'अगले दिन का काम'], loads: n => pl(n, `${n} truckload of paddy`, `${n} truckloads of paddy`, `${n} गाड़ी धान`, `${n} गाड़ी धान`), mandi: ['From the mandi', 'मंडी से'],
-  goes: k => [`Lot ${k} goes to FCI`, `लॉट ${k} FCI जाएगा`], bagsOf: ['580 bags of rice', '580 बोरी चावल'], payOne: n => pl(n, `${n} paddy bill to pay`, `${n} paddy bills to pay`, `धान का ${n} बिल चुकाना है`, `धान के ${n} बिल चुकाने हैं`),
+  goes: k => [`Lot ${k} goes to FCI`, `लॉट ${k} FCI जाएगा`], bagsOf: ['580 bags of rice', '580 बोरी चावल'], payOne: n => pl(n, `${n} bill to pay`, `${n} bills to pay`, `${n} बिल चुकाना है`, `${n} बिल चुकाने हैं`),
   planBy: ['The supervisor writes this list with the evening account.', 'सुपरवाइजर शाम के हिसाब के साथ यह सूची लिखते हैं।'],
 
   workHead: n => pl(n, `Paddy for about ${n} day`, `Paddy for about ${n} days`, `करीब ${n} दिन का धान`, `करीब ${n} दिन का धान`), dayWork: ['The day\'s work', 'दिन का काम'], cutAll: ['Bags of paddy cut', 'कुल बोरी धान कटा'], filled: ['Bags filled', 'भरी हुई बोरी'],
@@ -496,22 +494,36 @@ const W = {
   qHusk: ['Was any husk sold today?', 'आज हस्क बिका क्या?'], qPeople: ['How many people came that day?', 'उस दिन कितने लोग आए थे?'], qOpen: ['Why was the day not closed?', 'दिन बंद क्यों नहीं हुआ?'],
   brought: ['Bought rice', 'खरीदा चावल'],
   bagCount: ['Bag count', 'बोरी संख्या'],
-  point: ['Decimal point', 'पॉइंट'], erase: ['Delete', 'मिटाएँ'],
 
   toolsSub: ['One page for each part of the mill', 'मिल के हर काम का एक पेज'], plantTool: ['Plant', 'प्लांट'], govTool: ['Government', 'सरकारी'], staffTool: ['People', 'लोग'], comesNext: ['Coming next in this sample', 'इस नमूने में आगे आएगा'],
-  nextTools: [['grid', ['Store room', 'स्टोर रूम'], ['What is inside, and who took it', 'क्या रखा है, और किसने लिया']], ['mill', ['Building work', 'निर्माण का काम'], ['Civil work and the fabricator\'s iron', 'सिविल का काम और फैब्रिकेटर का लोहा']], ['tick', ['Matching', 'मिलान'], ['Two people, two figures, one look', 'दो लोग, दो गिनती, एक नजर में मिलान']]], loading: ['One moment', 'एक पल'],
+  nextTools: [['tick', ['Matching', 'मिलान'], ['Two people, two figures, one look', 'दो लोग, दो गिनती, एक नजर में मिलान']]], loading: ['One moment', 'एक पल'],
 
   /* gate and weighbridge: two people, two lists */
   atGate: ['Guard\'s truck register', 'गार्ड का गाड़ी रजिस्टर'], carries: [['Paddy', 'धान'], ['Bought rice', 'खरीदा चावल'], ['Empty, to load', 'खाली, माल लेने'], ['Something else', 'कुछ और']], gateCame: a => [`came at ${a[0]}`, `${a[1]} आई`], noSlipYet: ['No slip yet', 'पर्ची बाकी'], noSlip: ['No slip', 'पर्ची नहीं'], noGate: ['Has a slip, but is not in the register', 'पर्ची है, पर रजिस्टर में नहीं'],
   slipsN: (n, of) => n === of ? pl(of, `The only truck has its slip`, `All ${of} trucks have their slip`, 'एक ही गाड़ी, पर्ची बन गई', `सभी ${of} गाड़ियों की पर्ची बन गई`) : [`${n} of ${of} trucks have their slip`, `${of} में से ${n} गाड़ियों की पर्ची बनी`], slipsS: ['The register and the slips are written by two people', 'रजिस्टर और पर्ची दो अलग लोग लिखते हैं'],
   noSlipT: ['A truck left without a slip', 'एक गाड़ी बिना पर्ची के निकल गई'], qSlip: no => [`Why does truck ${no} have no slip?`, `गाड़ी ${no} की पर्ची क्यों नहीं बनी?`],
-  unloadAt: ['Unloaded at', 'कहाँ उतरी'], unloadBy: ['Unloaded by', 'किसने उतारी'], orderNo: ['Government order', 'सरकारी ऑर्डर नं.'], sacksIn: ['Sacks', 'बोरे'], sackSplit: [(a, b) => [`${f(a)} new, ${f(b)} used`, `${f(a)} नए, ${f(b)} पुराने`], (a, b) => [`${f(a)} jute, ${f(b)} plastic`, `${f(a)} जूट, ${f(b)} प्लास्टिक`]], discBags: ['Discoloured bags', 'डिस्कलर बोरी'], place: (to, s, n) => [`Warehouse ${to + 1}, stack ${s}, place ${n} of 6`, `वेयरहाउस ${to + 1}, स्टैक ${s}, 6 में से ${n}`],
+  unloadAt: ['Unloaded at', 'कहाँ उतरी'], unloadBy: ['Unloaded by', 'किसने उतारी'], orderNo: ['Government order', 'सरकारी ऑर्डर नं.'], sacksIn: ['Sacks', 'बोरे'], sackSplit: [(a, b) => [`${f(a)} new, ${f(b)} used`, `${f(a)} नए, ${f(b)} पुराने`], (a, b) => [`${f(a)} jute, ${f(b)} plastic`, `${f(a)} जूट, ${f(b)} प्लास्टिक`]], discBags: ['Discoloured bags', 'डिस्कलर बोरी'],
   /* sacks and printing */
   sackTool: ['Bags', 'बारदाना'], sackHead: x => [`${x}% given back`, `${x}% वापस किए`], ofSacks: ['spare sacks given back', 'बचे बोरे वापस किए'], line75: ['Needs 75%', '75% चाहिए'], over75: ['Above 75%', '75% से ऊपर'],
   printShort: n => [`Only ${f(n)} printed bags for the night`, `रात के लिए सिर्फ ${f(n)} छपी बोरी`], nightUsed: n => [`Last night used ${f(n)}`, `पिछली रात ${f(n)} लगी थीं`], qPrint: ['Can more bags be printed before the night?', 'रात से पहले और बोरी छप सकती है क्या?'],
   /* labour and shifts */
-  labourTool: ['Labour account', 'लेबर का हिसाब'], gangN: g => [`Contractor ${'ABC'[g]}`, `ठेकेदार ${'ABC'[g]}`], labourPay: ['labour pay', 'लेबर का खर्च'], forBags: n => pl(n, `for ${f(n)} bag`, `for ${f(n)} bags`, `${f(n)} बोरी के लिए`, `${f(n)} बोरी के लिए`), noWork: ['No labour work', 'लेबर का कोई काम नहीं'], dueAll: ['Due to the contractors', 'ठेकेदारों को देना बाकी'], advance: ['Advance', 'एडवांस'],
-  dutyTool: ['Who does what', 'किसका क्या काम'], dutyS: ['Shift list, and who is in charge', 'शिफ्ट लिस्ट, और कौन किसका इंचार्ज'], supervisor: ['Supervisor', 'सुपरवाइजर'], contractor: ['Contractor', 'ठेकेदार'],
+  labourTool: ['Labour account', 'लेबर का हिसाब'], gangN: g => [`Contractor ${'ABC'[g]}`, `ठेकेदार ${'ABC'[g]}`], labourPay: ['labour pay', 'लेबर का खर्च'], forBags: n => pl(n, `for ${f(n)} bag`, `for ${f(n)} bags`, `${f(n)} बोरी के लिए`, `${f(n)} बोरी के लिए`), dueAll: ['Due to the contractors', 'ठेकेदारों को देना बाकी'], advance: ['Advance', 'एडवांस'],
+  /* daily expenses, store room, building work */
+  costTool: ['Daily expenses', 'डेली खर्चा'], storeTool: ['Store room', 'स्टोर रूम'], workTool: ['Building work', 'निर्माण का काम'],
+  things: [['10-inch roll', 'रबर रोल, 10 इंच'], ['V-belt, B 68', 'वी-बेल्ट, B 68'], ['Bearing 6205', 'बेयरिंग 6205'], ['Stitching thread', 'सिलाई का धागा'], ['Grease', 'ग्रीस'], ['Welding rods', 'वेल्डिंग रॉड'], ['Printing ink', 'छपाई की स्याही'], ['Elevator bucket', 'एलिवेटर की बाल्टी'], ['Sieve, 1.8 mm', 'जाली, 1.8 एमएम'], ['Nuts and bolts, 12 mm', 'नट-बोल्ट, 12 एमएम'], ['Welding machine', 'वेल्डिंग मशीन'], ['Grinder', 'ग्राइंडर'], ['Chain block', 'चेन-पुली'], ['Spanner set', 'पाना सेट'], ['Ladder', 'सीढ़ी']],
+  sizes: [['Beam, 200 mm', 'बीम, 200 एमएम'], ['Channel, 100 mm', 'चैनल, 100 एमएम'], ['Angle, 65 mm', 'एंगल, 65 एमएम'], ['Angle, 50 mm', 'एंगल, 50 एमएम'], ['Pipe, 50 mm', 'पाइप, 50 एमएम'], ['Plate, 8 mm', 'प्लेट, 8 एमएम']],
+  civils: [['Digging', 'खुदाई'], ['Concrete', 'कंक्रीट'], ['Brick wall', 'ईंट की दीवार'], ['Plaster', 'प्लास्टर'], ['Floor', 'फर्श']], feet: [['cubic feet', 'घन फुट'], ['square feet', 'वर्ग फुट']],
+  spentDay: n => n ? [`${rs(n)} spent`, `${rs(n)} खर्च हुए`] : ['Nothing spent', 'कुछ खर्च नहीं हुआ'], vouchersN: n => pl(n, `${n} voucher`, `${n} vouchers`, `${n} वाउचर`, `${n} वाउचर`), withBuyer: ['With the buyer', 'खरीदारी वाले के पास'],
+  lowHead: n => n ? pl(n, `${n} thing is running low`, `${n} things are running low`, `${n} चीज कम बची है`, `${n} चीजें कम बची हैं`) : ['Nothing is running low', 'कोई चीज कम नहीं है'], frameHead: x => [`${x}% of the frame is done`, `ढाँचे का ${x}% काम हुआ`], lateBy: n => pl(n, `${n} day late`, `${n} days late`, `${n} दिन लेट`, `${n} दिन लेट`),
+  byBus: x => [`By bus, reaches ${x[0]}`, `बस से, ${x[1]} तक`], ofDay: (d, a) => [`${d[0]}, ${a[0]}`, `${d[1]}, ${a[1]}`],
+  paperOff: n => [`The paper vouchers say ${rs(Math.abs(n))} ${n > 0 ? 'more' : 'less'} than the app`, `कागज के वाउचर में ऐप से ${rs(Math.abs(n))} ${n > 0 ? 'ज्यादा' : 'कम'} हैं`], qPaper: ['Which voucher is not in the app?', 'कौन सा वाउचर ऐप में नहीं लिखा गया?'],
+  boxOff: n => [`The cash box has ${rs(Math.abs(n))} ${n > 0 ? 'more' : 'less'}`, `पेटी में ${rs(Math.abs(n))} ${n > 0 ? 'ज्यादा' : 'कम'} हैं`], qBox: ['Why does the cash differ?', 'नकद में फर्क क्यों है?'], noTill: ['The cash was not counted', 'नकद नहीं गिना गया'], qTill: ['Why was the cash not counted?', 'नकद क्यों नहीं गिना गया?'],
+  storeOff: (x, n, less) => [`${x[0]}: ${n} ${less ? 'fewer' : 'more'} in the store than in the app`, `${x[1]}: स्टोर में ऐप से ${n} ${less ? 'कम' : 'ज्यादा'}`], qStore: x => [`${x[0]}: why does the count differ?`, `${x[1]}: गिनती में फर्क क्यों है?`],
+  notHere: x => [`${x[0]}: paid for, but not here yet`, `${x[1]}: पैसा दे दिया, सामान नहीं आया`], paidOn: x => [`Paid on ${x[0]}`, `${x[1]} को पैसा दिया`], qWhere: x => [`${x[0]}: where is it now?`, `${x[1]}: सामान कहाँ तक पहुँचा?`],
+  ironGone: n => n > 0 ? [`${f(n)} kg of iron is missing`, `${f(n)} किलो लोहा नहीं मिल रहा`] : [`${f(-n)} kg more iron than was given`, `दिए से ${f(-n)} किलो ज्यादा लोहा`], qIron: (x, n) => n < 0 ? [`${x[0]}: which slip was not typed?`, `${x[1]}: कौन सी पर्ची नहीं लिखी गई?`] : [`${x[0]}: where are the ${f(n)} kg?`, `${x[1]}: ${f(n)} किलो कहाँ गया?`],
+  claimOff: (x, a, b) => [`${x[0]}: ${a} claimed, ${b} measured`, `${x[1]}: ${a} बोला, ${b} नापा`], qClaim: x => [`${x[0]}: why was more claimed than measured?`, `${x[1]}: नाप से ज्यादा क्यों बोला?`],
+
+  dutyTool: ['Who does what', 'किसका क्या काम'], dutyS: ['Shift list, and who is in charge', 'शिफ्ट लिस्ट, और कौन किसका इंचार्ज'],
 
   /* the other pages of the family */
   back: ['Back', 'पीछे'], went: n => pl(n, 'truck went out', 'trucks went out', 'गाड़ी गई', 'गाड़ियाँ गईं'), wentN: n => n ? pl(n, `${n} truck went out`, `${n} trucks went out`, `${n} गाड़ी गई`, `${n} गाड़ियाँ गईं`) : ['No truck went out', 'कोई गाड़ी नहीं गई'],
@@ -522,31 +534,23 @@ const W = {
   billOf: x => [`Bill of ${x[0]}`, `${x[1]} का बिल`], photoBill: ['Photo of the bill', 'बिल का फोटो'], onBill: ['On the bill', 'बिल में'], arrivedKg: ['Arrived', 'मिल में आया'], billMore: x => [`The bill asks for ${x} quintals that did not arrive.`, `बिल में ${x} क्विंटल ज्यादा लिखा है, जो मिल में नहीं आया।`], billSame: ['The bill matches what arrived.', 'बिल और मिल का वजन बराबर है।'],
   amount: ['Amount', 'रकम'], leftPay: ['Left to pay', 'देना बाकी'], paidBy: (d, w) => [`${d[0]}, ${w[0].toLowerCase()}`, `${d[1]}, ${w[1]}`], addsUp: ['A bill counts as paid only when its payments add up.', 'भुगतान का जोड़ पूरा होने पर ही बिल चुकाया माना जाता है।'], ways: [['Bank', 'बैंक'], ['UPI', 'यूपीआई'], ['Cheque', 'चेक'], ['Cash', 'नकद']],
   rejSale: ['Rejection sale', 'रिजेक्शन की बिक्री'], nonsortSale: ['Non-sortex broken sale', 'नॉन-सॉर्टेक्स ब्रोकन की बिक्री'], murgiSale: ['Murgi dana sale', 'मुर्गीदाना की बिक्री'], huskSale: ['Husk sale', 'हस्क की बिक्री'], saleOf: x => [`${x[0]} sale`, `${x[1]} की बिक्री`],
-  spentHead: ['Money spent', 'खर्च हुआ पैसा'], spentOn: [['Diesel', 'डीजल'], ['Repairs', 'मरम्मत'], ['Labour', 'लेबर'], ['Truck fare', 'भाड़ा'], ['Electricity', 'बिजली का बिल'], ['Something else', 'कुछ और']],
+  spentHead: ['Money spent', 'खर्च हुआ पैसा'], spentOn: [['Diesel', 'डीजल'], ['Repairs', 'मरम्मत'], ['Labour', 'लेबर'], ['Truck fare', 'भाड़ा'], ['Electricity', 'बिजली का बिल'], ['Civil contractor', 'सिविल ठेकेदार'], ['Something else', 'कुछ और']],
 
-  owedHead: n => n ? pl(n, `${n} lot still owed`, `${n} lots still owed`, `${n} लॉट देना बाकी`, `${n} लॉट देने बाकी`) : ['Every lot has gone', 'सब लॉट भेज दिए'], inTime: ['In time', 'समय पर'], behind: ['Behind', 'देर हो रही है'], daysLeft: ['days left', 'दिन बचे'], daysNeed: ['days needed', 'दिन लगेंगे'], lastDate: ['last date', 'आखिरी तारीख'],
-  pace: ['At the speed of the last seven days.', 'पिछले सात दिन की रफ्तार से।'], eachLot: ['Every lot', 'हर लॉट'], lotN: k => [`Lot ${k}`, `लॉट ${k}`], lotsN: (a, b) => a === b ? [`Lot ${a}`, `लॉट ${a}`] : [`Lots ${a} to ${b}`, `लॉट ${a} से ${b}`], notSentYet: n => n ? pl(n, `Not sent yet, ${n} is ready`, `Not sent yet, ${n} are ready`, `अभी भेजे नहीं, ${n} तैयार है`, `अभी भेजे नहीं, ${n} तैयार हैं`) : ['Not sent yet', 'अभी भेजे नहीं'],
-  lotStep: [['Sent', 'भेजा'], ['Weighed there', 'वहाँ तौला'], ['Accepted', 'पास हुआ'], ['Billed', 'बिल दिया'], ['Paid', 'पैसा आया']], stepOn: (x, d) => [`${x[0]} on ${d[0]}`, `${x[1]}, ${d[1]}`], refused: ['Rejected', 'रिजेक्ट'], lotBack: k => [`Lot ${k} was rejected`, `लॉट ${k} रिजेक्ट हो गया`], qBack: k => [`Why was Lot ${k} rejected?`, `लॉट ${k} क्यों रिजेक्ट हुआ?`],
+  owedHead: n => n ? pl(n, `${n} lot still owed`, `${n} lots still owed`, `${n} लॉट देना बाकी`, `${n} लॉट देने बाकी`) : ['Every lot has gone', 'सब लॉट भेज दिए'], lotBack: k => [`Lot ${k} was rejected`, `लॉट ${k} रिजेक्ट हो गया`], qBack: k => [`Why was Lot ${k} rejected?`, `लॉट ${k} क्यों रिजेक्ट हुआ?`],
 
-  whoHead: (n, of) => [`${n} of ${of} staff came`, `${of} में से ${n} लोग आए`], fromTo: (a, b) => [`${a[0]} to ${b[0]}`, `${a[1]} से ${b[1]}`], inSince: a => [`Came at ${a[0]}, still inside`, `आया ${a[1]}, अभी अंदर`], didNot: ['Did not come', 'नहीं आया'], gateNote: ['Each person taps in and out on the phone at the gate. The phone writes the time itself.', 'हर व्यक्ति गेट के फोन पर आया और गया दबाता है। समय फोन खुद लिखता है।'],
-  crew: [['Head supervisor', 'हेड सुपरवाइजर'], ['Plant supervisor 1', 'प्लांट सुपरवाइजर 1'], ['Plant supervisor 2', 'प्लांट सुपरवाइजर 2'], ['Weighbridge', 'कांटा पर्ची'], ['Lab', 'लैब'], ['Accounts', 'हिसाब-किताब'], ['Machine operator 1', 'मशीन ऑपरेटर 1'], ['Machine operator 2', 'मशीन ऑपरेटर 2'], ['Electrician', 'बिजली मिस्त्री'], ['Mechanic', 'मिस्त्री'], ['Empty bags', 'बारदाना'], ['Driver', 'ड्राइवर'], ['Guard', 'गार्ड'], ['Helper', 'हेल्पर']],
+  whoHead: (n, of) => [`${n} of ${of} staff came`, `${of} में से ${n} लोग आए`], fromTo: (a, b) => [`${a[0]} to ${b[0]}`, `${a[1]} से ${b[1]}`],
 
-  inFinal: ['broken in the final rice', 'ब्रोकन, फाइनल चावल में'], labHead: x => [`${x}% broken in the final rice`, `फाइनल चावल में ${x}% ब्रोकन`], within: ['Under 25%', '25% से कम'], beyond: ['Over 25%', '25% से ज्यादा'], limit: ['The government takes rice with up to 25% broken.', 'सरकार 25% तक ब्रोकन वाला चावल लेती है।'],
-  eachStep: ['Broken rice after each machine', 'हर मशीन के बाद ब्रोकन'], husker: n => [`Husker ${n}`, `हस्कर ${n}`], polisher: n => [`Polisher ${n}`, `पॉलिशर ${n}`], silky: ['Silky', 'सिल्की'], final: ['Final', 'फाइनल'], moistOf: x => [`Moisture, ${x[0].toLowerCase()}`, `मॉइस्चर, ${x[1]}`], disc: ['Discolour', 'डिस्कलर'], chem: ['Chemical test', 'केमिकल टेस्ट'], chemIs: [['Passed', 'पास'], ['Failed', 'फेल']],
-  byLab: ['The lab checks each running plant three times a day.', 'जो प्लांट चले, लैब उसकी दिन में तीन बार जाँच करती है।'], rounds: [['Morning', 'सुबह'], ['Afternoon', 'दोपहर'], ['Evening', 'शाम']], threeTimes: ['Three reports a day', 'दिन की तीन रिपोर्ट'], threeNote: ['Broken in the final rice.', 'फाइनल चावल में ब्रोकन।'], stood1: ['Stopped', 'बंद था'], missing1: ['Did not come', 'नहीं आई'], notYet1: ['Not yet', 'अभी बाकी'], noLab: ['No report yet', 'अभी कोई रिपोर्ट नहीं'],
-  noReport: r => [`The ${['morning', 'afternoon', 'evening'][r]} lab report did not come`, `लैब की ${['सुबह', 'दोपहर', 'शाम'][r]} की रिपोर्ट नहीं आई`], qReport: r => [`Why is there no lab report for the ${['morning', 'afternoon', 'evening'][r]}?`, `लैब की ${['सुबह', 'दोपहर', 'शाम'][r]} की रिपोर्ट क्यों नहीं आई?`], oldRice: ['Bought rice failed the freshness test', 'खरीदा चावल ताजगी की जाँच में फेल'], qOldRice: ['Where did the old rice come from?', 'पुराना चावल कहाँ से आया?'],
-  beforeGo: ['Checked before a lot leaves', 'लॉट जाने से पहले की जाँच'], checkIs: (m, b, d, bad) => [`${m}% moisture, ${b}% broken, ${d}% discolour, ${bad ? 'old' : 'fresh'}`, `मॉइस्चर ${m}%, ब्रोकन ${b}%, डिस्कलर ${d}%, ${bad ? 'पुराना' : 'ताजा'}`], fresh: ['Freshness test', 'ताजगी की जाँच'], freshIs: [['Green: fresh', 'हरा: ताजा'], ['Not green: old', 'हरा नहीं: पुराना']], fits: [['May go', 'जा सकता है'], ['With a price cut', 'कटौती के साथ'], ['Should not go', 'अभी न भेजें']], brokenHigh: x => [`Broken rice is ${x}% in the final`, `फाइनल में ब्रोकन ${x}% है`], limitIs: ['The limit is 25%', 'सीमा 25% है'], chemBad: ['The chemical test failed', 'केमिकल टेस्ट फेल हुआ'], qBroken: ['Why is there so much broken rice?', 'ब्रोकन इतना ज्यादा क्यों है?'], qChem: ['Why did the chemical test fail?', 'केमिकल टेस्ट फेल क्यों हुआ?'],
+  inFinal: ['broken in the final rice', 'ब्रोकन, फाइनल चावल में'], labHead: x => [`${x}% broken in the final rice`, `फाइनल चावल में ${x}% ब्रोकन`], within: ['Under 25%', '25% से कम'], beyond: ['Over 25%', '25% से ज्यादा'], moistOf: x => [`Moisture, ${x[0].toLowerCase()}`, `मॉइस्चर, ${x[1]}`], disc: ['Discolour', 'डिस्कलर'],
+  noReport: r => [`The ${['morning', 'afternoon', 'evening'][r]} lab report did not come`, `लैब की ${['सुबह', 'दोपहर', 'शाम'][r]} की रिपोर्ट नहीं आई`], qReport: r => [`Why is there no lab report for the ${['morning', 'afternoon', 'evening'][r]}?`, `लैब की ${['सुबह', 'दोपहर', 'शाम'][r]} की रिपोर्ट क्यों नहीं आई?`], oldRice: ['Bought rice failed the freshness test', 'खरीदा चावल ताजगी की जाँच में फेल'], qOldRice: ['Where did the old rice come from?', 'पुराना चावल कहाँ से आया?'], fresh: ['Freshness test', 'ताजगी की जाँच'], freshIs: [['Green: fresh', 'हरा: ताजा'], ['Not green: old', 'हरा नहीं: पुराना']], brokenHigh: x => [`Broken rice is ${x}% in the final`, `फाइनल में ब्रोकन ${x}% है`], limitIs: ['The limit is 25%', 'सीमा 25% है'], chemBad: ['The chemical test failed', 'केमिकल टेस्ट फेल हुआ'], qBroken: ['Why is there so much broken rice?', 'ब्रोकन इतना ज्यादा क्यों है?'], qChem: ['Why did the chemical test fail?', 'केमिकल टेस्ट फेल क्यों हुआ?'],
 
-  canOpen: ['Who can open this page', 'यह पेज कौन खोल सकता है'], canHead: n => pl(n, `${n} person can read this page`, `${n} people can read this page`, `यह पेज ${n} व्यक्ति देख सकता है`, `यह पेज ${n} लोग देख सकते हैं`), youDecide: ['Only you two change this list.', 'यह सूची सिर्फ आप दोनों बदल सकते हैं।'], readers: ['Who reads it', 'जो देखते हैं'], writers: ['Who fills it in', 'जो लिखते हैं'],
-  people: [['Owner', 'मालिक'], ['Looks after the app', 'ऐप सँभालने वाले'], ['Family member 1', 'परिवार के सदस्य 1'], ['Family member 2', 'परिवार के सदस्य 2']], inLang: [['English', 'अंग्रेजी'], ['Hindi', 'हिन्दी']], money1: ['sees money', 'पैसा दिखता है'], money0: ['cannot see money', 'पैसा नहीं दिखता'], linkSent: ['Link sent, not opened yet', 'लिंक भेजा, अभी खोला नहीं'],
-  addOne: ['Add someone', 'किसी को जोड़ें'], theirName: ['Name', 'नाम'], theyWill: ['What will they do?', 'क्या करेंगे?'], theyRead: ['Read this page', 'यह पेज देखेंगे'], startIn: ['Language', 'भाषा'], seesMoney: ['Can they see money?', 'क्या पैसा दिखे?'], yesNo: [['Yes', 'हाँ'], ['No', 'नहीं']], makeLink: ['Make the link', 'लिंक बनाएँ'], linkIs: ['The link opens once, on one phone. They then choose their own PIN.', 'लिंक एक बार, एक ही फोन पर खुलता है। फिर वे अपना PIN खुद चुनते हैं।'],
-  takeOff: ['Remove from the list', 'सूची से हटाएँ'], taken: x => [`${x[0]} can no longer open it.`, `${x[1]}: अब पेज नहीं खुलेगा।`], undo: ['Undo', 'वापस लें'], changes: ['Changes to this list', 'सूची में बदलाव'], added: x => [`${x[0]} was added`, `जोड़ा गया: ${x[1]}`], removed: x => [`${x[0]} was removed`, `हटाया गया: ${x[1]}`], changed: x => [`${x[0]} was changed`, `बदला गया: ${x[1]}`],
+  canOpen: ['Who can open this page', 'यह पेज कौन खोल सकता है'], canHead: n => pl(n, `${n} person can read this page`, `${n} people can read this page`, `यह पेज ${n} व्यक्ति देख सकता है`, `यह पेज ${n} लोग देख सकते हैं`),
+  people: [['Owner', 'मालिक'], ['Looks after the app', 'ऐप सँभालने वाले'], ['Family member 1', 'परिवार के सदस्य 1'], ['Family member 2', 'परिवार के सदस्य 2']], undo: ['Undo', 'वापस लें'],
 
   urgent: x => [`Urgent news, ${x[0]}`, `जरूरी खबर, ${x[1]}`], seen: ['Seen', 'देख लिया'], newsIs: [['A machine has broken down', 'मशीन खराब हो गई है'], ['There has been an accident', 'दुर्घटना हो गई है'], ['A lot has been rejected', 'एक लॉट रिजेक्ट हो गया है'], ['Officers have come to check', 'अधिकारी जाँच के लिए आए हैं'], ['Please call the mill', 'मिल में फोन करें']], qNews: ['What has happened? Is everyone all right?', 'क्या हुआ? सब ठीक हैं?'],
   countOff: n => [`The counts are ${f(n)} ${n === 1 ? 'bag' : 'bags'} apart`, `गिनती में ${f(n)} बोरी का फर्क है`], qCount: ['Why do the counts differ?', 'गिनती में फर्क क्यों है?'], powerUsed: ['Electricity used', 'बिजली लगी'], unitsN: x => [`${x} units`, `${x} यूनिट`],
   openAs: ['Whose page do you want to see?', 'किसका पेज देखना है?'],
-  roles: {family: ['Family', 'परिवार'], plant: ['Plant supervisor', 'प्लांट सुपरवाइजर'], foreman: ['Foreman', 'फोरमैन'], gate: ['Gate phone', 'गेट का फोन'], register: ['Weighbridge', 'कांटा पर्ची'], bagman: ['Bag in-\u2060charge', 'बारदाना इंचार्ज'], head: ['Head supervisor', 'हेड सुपरवाइजर'], cash: ['Accounts', 'हिसाब-किताब'], labdesk: ['Lab', 'लैब'], join: ['New person', 'नया व्यक्ति']},
-  does: {family: ['Reads the whole day on one page', 'एक पेज पर पूरा दिन'], plant: ['Old plant, day shift: cut, filled, stopped', 'पुराना प्लांट, डे शिफ्ट: कटाई, भराई, बंद'], foreman: ['Who works in which shift', 'किस शिफ्ट में कौन'], gate: ['Trucks and people, in and out', 'गाड़ी और लोग: कौन आया, कौन गया'], register: ['Slips of all trucks, with their weights', 'हर गाड़ी की पर्ची और वजन'], bagman: ['Printing, and sacks given back', 'छपाई, और वापस किए बोरे'], head: ['Counts, labour slips, evening account', 'गिनती, लेबर पर्ची, शाम का हिसाब'], cash: ['Bills, payments, money in and out', 'बिल, भुगतान, आया पैसा, खर्च'], labdesk: ['Three reports a day, a check of each lot', 'दिन में तीन रिपोर्ट, हर लॉट की जाँच'], join: ['Opens the link for the first time', 'पहली बार लिंक खोलने पर']}, typeIt: ['Please fill this in', 'इसे भरें'], ourW: ['Our weight', 'हमारा वजन'], thereW: ['Their weight', 'उनका वजन'], labourBook: ['Labour register', 'लेबर रजिस्टर'], eveCount: ['The count comes in the evening.', 'गिनती शाम को होती है।'], threeCounts: ['The three counts', 'तीनों गिनती'], agree: ['They agree', 'तीनों बराबर'], apart: n => [`${f(n)} apart`, `${f(n)} का फर्क`], good: ['Good: 11 to 13.5', 'अच्छा: 11 से 13.5'], upTo22: ['Usually 11 to 22', 'आम तौर पर 11 से 22'], badGrain: ['Black and yellow grains', 'काला-पीला दाना'], seeTheirs: ['What they see', 'उन्हें क्या दिखेगा'],
+  roles: {family: ['Family', 'परिवार'], plant: ['Plant supervisor', 'प्लांट सुपरवाइजर'], foreman: ['Foreman', 'फोरमैन'], gate: ['Gate phone', 'गेट का फोन'], register: ['Weighbridge', 'कांटा पर्ची'], bagman: ['Bag in-\u2060charge', 'बारदाना इंचार्ज'], head: ['Head supervisor', 'हेड सुपरवाइजर'], cash: ['Accounts', 'हिसाब-किताब'], labdesk: ['Lab', 'लैब'], buyer: ['Buying', 'खरीदारी'], daily: ['Daily expenses', 'डेली खर्चा'], keeper: ['Store in-\u2060charge', 'स्टोर इंचार्ज'], site: ['Site in-\u2060charge', 'साइट इंचार्ज'], join: ['New person', 'नया व्यक्ति']},
+  does: {family: ['Reads the whole day on one page', 'एक पेज पर पूरा दिन'], plant: ['Old plant, day shift: cut, filled, stopped', 'पुराना प्लांट, डे शिफ्ट: कटाई, भराई, बंद'], foreman: ['Shift list, and things that are needed', 'शिफ्ट लिस्ट, और जो सामान चाहिए'], gate: ['Trucks and people, in and out', 'गाड़ी और लोग: कौन आया, कौन गया'], register: ['Slips of all trucks, with their weights', 'हर गाड़ी की पर्ची और वजन'], bagman: ['Printing, and sacks given back', 'छपाई, और वापस किए बोरे'], head: ['Counts, labour slips, evening account', 'गिनती, लेबर पर्ची, शाम का हिसाब'], cash: ['Bills, payments, cash count', 'बिल, भुगतान, नकद की गिनती'], labdesk: ['Three reports a day, a check of each lot', 'दिन में तीन रिपोर्ट, हर लॉट की जाँच'], buyer: ['Buys what is needed, sends it by bus', 'जो सामान चाहिए, खरीदकर भेजना'], daily: ['Writes a voucher for every expense', 'हर खर्च का वाउचर लिखना'], keeper: ['What comes in, what goes out, to whom', 'क्या आया, क्या गया, किसको दिया'], site: ['Fabricator, iron and civil work', 'फैब्रिकेटर, लोहा और सिविल काम'], join: ['Opens the link for the first time', 'पहली बार लिंक खोलने पर']}, ourW: ['Our weight', 'हमारा वजन'], thereW: ['Their weight', 'उनका वजन'], labourBook: ['Labour register', 'लेबर रजिस्टर'], eveCount: ['The count comes in the evening.', 'गिनती शाम को होती है।'], threeCounts: ['The three counts', 'तीनों गिनती'], agree: ['They agree', 'तीनों बराबर'], apart: n => [`${f(n)} apart`, `${f(n)} का फर्क`],
 };
 
 /* ---------- Made-up week ---------- */
@@ -574,7 +578,7 @@ const D = [
 ];
 const TODAY = 6, STAFF = 14, LOT = 580, LOTS = 10, FIRST = 10, LAST = 31, T = D[TODAY], Y = D[TODAY - 1];   // ten lots, numbered from 10, are owed by day 31
 const GOV = {10: [0, 1, 2, 3, 5], 11: [1, 2, 3, 5], 12: [2, 3, 5], 13: [4]};                     // the days on which a lot was sent, weighed there, accepted, billed and paid
-const there = {10: 29310, 11: 29336, 12: 29290}, CHECK = {10: [131, 209, 19, 0], 11: [129, 214, 22, 0], 12: [133, 203, 18, 0], 13: [130, 221, 20, 0]};   // the lab's check before a lot leaves: moisture, broken, discolour, freshness test
+const there = {10: 29310, 11: 29336, 12: 29290};
 const DUE = [660, 900, 1140], LESS = [[3, 8], [0, 6], [0, 5]];                                       // the three lab reports are due at 11 am, 3 pm and 7 pm; how far each made-up one lies below the day's highest
 // Where the sample starts. rate: paise for one bag that is unloaded, cut, filled and stitched, loaded, for contractor A, B and C. owed: what they were still due. duty: supervisor, operator and contractor of the four shifts, and who does the trucks.
 // full: the sacks around each kind of paddy, new and used, for our own jute and plastic. heap: the empty ones, government new, government used, our jute, our plastic. came, gone, back, torn: government sacks since the season began
@@ -592,11 +596,10 @@ const BILLS = [
   {day: -5, no: 'MP00 1051', at: 27780, kg: 27800, sum: 655000, pays: [[-5, 425000, 0], [1, 230000, 0]]}, {day: -2, no: 'MP00 1081', at: 27905, kg: 27920, sum: 660000, pays: [[-2, 400000, 0]]},
   {day: 2, no: 'MP00 1122', at: 27890, kg: 28340, sum: 645000, pays: [[2, 400000, 0]]}, {day: 4, no: 'MP00 1142', at: 27705, kg: 27740, sum: 640000, pays: [[4, 400000, 2]]},
 ];
-const NOBILL = [{day: TODAY, no: 'MP00 1162', at: 27650}], EXTRA = [];                            // bought trucks still without a bill; other money that came in
+const NOBILL = [{day: TODAY, no: 'MP00 1162', at: 27650}, {day: 4, no: 'MP00 1144', at: 21395, rice: 1}], EXTRA = [];                            // bought trucks still without a bill; other money that came in
 // in and out of each person on the last day, in minutes since midnight. ABSENT: who stays away first when fewer come
 const CREW = [[520, 1205], [530, 1170], [535, 1180], [545, 1130], [550, 1125], [570, 1140], [510, 1160], [515, 1165], [540, 1150], [525, 1050], [540, 1135], [560, 1145], [480, 0], [555, 1125]], ABSENT = [8, 11, 5, 13, 9, 10, 7, 6, 4, 3, 2, 1];
-const PEOPLE = [{t: W.people[0], lang: 0, money: 0}, {t: W.people[1], lang: 0, money: 0}, {t: W.people[2], lang: 0, money: 0}, {t: W.people[3], lang: 1, money: 1}, ...['head', 'foreman', 'plant', 'register', 'labdesk', 'bagman', 'cash', 'gate'].map(r => ({t: W.roles[r], lang: 1, r}))];
-const CHANGES = [[5, 'added', W.people[3]], [2, 'changed', W.roles.gate], [0, 'added', W.roles.labdesk]];
+const PEOPLE = [{t: W.people[0], lang: 0, money: 0}, {t: W.people[1], lang: 0, money: 0}, {t: W.people[2], lang: 0, money: 0}, {t: W.people[3], lang: 1, money: 1}, ...['head', 'foreman', 'plant', 'register', 'labdesk', 'bagman', 'cash', 'daily', 'buyer', 'keeper', 'site', 'gate'].map(r => ({t: W.roles[r], lang: 1, r}))];
 let NEWS = null, GATE = null, GODOWN = '';                                                         // what the head supervisor and the gate phone send
 
 /* ---------- State and small helpers ---------- */
@@ -674,13 +677,11 @@ const unpaidOn = i => BILLS.filter(b => b.day <= i && leftOf(b, i) > 0), paidOn 
 const saleName = w => W[w + 'Sale'] || W.saleOf(W[w]);
 const income = i => [...D.flatMap(d => d.outs).filter(o => o.paid).map(o => ({day: o.paid[0], a: o.paid[1], t: saleName(o.w)})), ...EXTRA].filter(x => x.day <= i).sort((a, b) => b.day - a.day);
 const daysLeft = i => { const w = D.slice(0, i + 1).filter((d, k) => k < TODAY && !d.off).map(cutOf); return Math.round(stock(i).paddy[3] / (add(w) / w.length)); };
-const lotsBy = i => Object.keys(GOV).filter(k => GOV[k][0] <= i), sentBy = i => lotsBy(i).filter(k => !GOV[k].bad).length, nextLot = () => FIRST + Object.keys(GOV).length;
+const lotsBy = i => Object.keys(GOV).filter(k => GOV[k][0] <= i), sentBy = i => lotsBy(i).filter(k => !GOV[k].bad).length;
 function lab(d) {   // the newest report. Two plants send one each: the page shows the one with more broken rice, and a failed test of either
   const r = [2, 1, 0].find(r => d.labs[r].some(x => x?.v)), l = r == null ? [] : d.labs[r].map((x, p) => ({...x, p, r})).filter(x => x.v).sort((a, b) => b.v[9] - a.v[9]);
   return l.length ? {...l[0], chem: +l.some(x => x.chem)} : {v: [], chem: 0};
 }
-const fitOf = c => c[3] || c[0] > 150 || c[1] > 250 || c[2] > 30 ? 2 : +(c[0] > 140);              // may this lot go: yes (0), only with a cut in the price (1), no (2)
-const spotOf = lot => [3 + Math.floor((lot - FIRST) / 6), (lot - FIRST) % 6 + 1];                    // six lots make one stack at the warehouse
 const crew = i => i === TODAY && GATE ? GATE : CREW.map((x, k) => ABSENT.slice(0, STAFF - D[i].came).includes(k) ? null : x), came = i => D[i].came == null ? null : crew(i).filter(Boolean).length;
 const apart = d => { const l = d.count && [cutOf(d), d.count[0], d.count[1]]; return l ? Math.max(...l) - Math.min(...l) : 0; };
 function versus(i) {   // compared with the last working day; today, which has only its day shift so far, with that day's day shift
@@ -713,7 +714,6 @@ function sacks(i) {
 }
 const ready = i => BASE.print + add(D.slice(0, i + 1).map(d => add(d.print.map(p => p[1] - p[2])) - made(d, 'rice')));   // printed bags that are still empty
 const nightUse = i => { while (i >= 0) { const n = add(D[i].runs.map(r => r.s ? filled(r, 'rice') : 0)); if (n) return n; i--; } return 0; };   // rice bags filled by the last night shift
-const lotPrint = i => { const l = {...BASE.lots}; D.slice(0, i + 1).forEach(d => d.print.forEach(([k, n, bad]) => l[k] = (l[k] || 0) + n - bad)); return l; };
 // Labour is paid by the bag. The bags come from the plants and the trucks, the contractor from the shift list, so nobody counts anything twice
 const GANGS = [0, 1, 2], dutyOf = i => { while (i >= 0 && !D[i].duty) i--; return i < 0 ? BASE.duty : D[i].duty; };   // a shift list holds until the foreman changes it
 function worked(i) {   // bags by contractor, then by job: unloaded, cut, filled and stitched, loaded
@@ -725,14 +725,10 @@ function worked(i) {   // bags by contractor, then by job: unloaded, cut, filled
 }
 const wage = (g, n) => n.map((x, j) => Math.round(x * BASE.rate[g][j] / 100)), earned = (i, g) => add(wage(g, worked(i)[g])), labourOn = i => add(GANGS.map(g => earned(i, g)));   // each line is rounded to the rupee once
 const paidTo = (i, g, adv) => add(D[i].spent.map(x => x[1] === 2 && x[2] === g && (adv == null || +!!x[3] === adv) ? x[0] : 0)), dueTo = (i, g) => BASE.owed[g] + add(D.slice(0, i + 1).map((_, k) => earned(k, g) - paidTo(k, g)));
-function menOf(i, g) {   // from the signed slip; until then the count at the gate, shared among those who worked
-  const s = D[i].slips?.[g], m = D[i].men, on = GANGS.filter(k => add(worked(i)[k])), part = k => Math.round(m * 3 / (on.length * 3 + 1)); if (s?.men) return s.men;
-  return !m || !on.includes(g) ? 0 : g === on[0] ? m - add(on.slice(1).map(part)) : part(g);
-}
 
 // everything that needs a look. no: it should have happened and did not. next: it concerns the coming night
 function look(i) {
-  const d = D[i], less = off(d.trucks, -1), more = off(d.trucks, 1), n = apart(d), l = lab(d), back = lotsBy(i).find(k => GOV[k].bad <= i), lone = i < TODAY ? noSlip(i) : [], late = i < TODAY && !d.off ? [0, 1, 2].filter(r => d.labs[r].some(x => !x)) : [];
+  const d = D[i], less = off(d.trucks, -1), more = off(d.trucks, 1), n = apart(d), l = lab(d), back = lotsBy(i).find(k => GOV[k].bad <= i), lone = i < TODAY ? noSlip(i) : [], late = i < TODAY && !d.off ? [0, 1, 2].filter(r => d.labs[r].some(x => !x)) : [], paper = paperGap(i), cash = cashGap(i);
   return [
     less && {i: 'truck', t: W.truckShort(...less), q: W.qShort(less[1])},
     more && {i: 'truck', t: W.truckOver(...more), q: W.qOver(more[1])},
@@ -743,15 +739,93 @@ function look(i) {
     l.chem && {i: 'lab', t: W.chemBad, q: W.qChem},
     d.trucks.some(x => x[3]?.from > 3 && x[3].chem) && {i: 'lab', t: W.oldRice, q: W.qOldRice},
     back && {i: 'hall', t: W.lotBack(back), q: W.qBack(back)},
+    paper ? {i: 'bill', t: W.paperOff(paper), s: cash && W.boxOff(cash), q: W.qPaper} : cash && {i: 'money', t: W.boxOff(cash), q: W.qBox},
+    ...store(i).apart.map(([x, n]) => ({i: 'box', t: W.storeOff(W.things[x], cnt(x, Math.abs(n)), n < 0), q: W.qStore(W.things[x])})),
+    ...d.left ? iron(i).l.map((x, k) => x.bad && {i: 'beam', t: W.ironGone(x.kg), s: W.sizes[k], q: W.qIron(W.sizes[k], x.kg)}) : [],
+    ...d.civil.filter(overClaim).map(c => ({i: 'beam', t: W.claimOff(W.civils[c[0]], f(c[1] / 100), f(taped(c) / 100)), s: W.feet[CIVIL[c[0]][0]], q: W.qClaim(W.civils[c[0]])})),
     i === TODAY && ready(i) < nightUse(i) && {i: 'bags', t: W.printShort(ready(i)), s: W.nightUsed(nightUse(i)), q: W.qPrint, next: 1},
     ...late.map(r => ({i: 'lab', t: W.noReport(r), s: W.notYet, q: W.qReport(r), no: 1})),
     d.late && !left(d, 'lot', d.late) && {i: 'sack', t: W.lotStayed(d.late), s: W.noTruck, q: W.qLot(d.late), no: 1},
     d.noHusk && !left(d, 'w', 'husk') && {i: 'clock', t: W.noHusk, s: W.notYet, q: W.qHusk, no: 1},
+    ...d.off ? [] : overdue(i).map(w => ({i: 'bus', t: W.notHere(nameOf(w)), s: W.paidOn(short(w.paid[0])), q: W.qWhere(nameOf(w)), no: 1})),
+    i < TODAY && !d.off && !d.till && {i: 'money', t: W.noTill, s: W.notYet, q: W.qTill, no: 1},
     d.came == null && {i: 'person', t: W.noPeople, s: W.notYet, q: W.qPeople, no: 1},
     !d.shut && i < TODAY && {i: 'clock', t: W.notShut, s: W.unchecked, q: W.qOpen, no: 1},
   ].filter(Boolean).map((l, k) => ({...l, k}));
 }
 const jobs = p => p.off ? [] : [p.in && {i: 'truck', t: W.loads(p.in), s: W.mandi}, p.lot && {i: 'sack', t: W.goes(p.lot), s: W.bagsOf}, p.pay && {i: 'money', t: W.payOne(p.pay)}].filter(Boolean);
+/* ---------- Buying, daily expenses, store room, building work: made-up week and sums ---------- */
+// THINGS: unit, how many the store has when the sample starts, the lowest level, the shelf, what one cost last time. From number 10 on they must come back, the others are used up
+const THINGS = [[0, 14, 8, 'A1', 1650], [0, 6, 4, 'A2', 390], [0, 5, 4, 'A3', 215], [4, 14, 12, 'B1', 90], [1, 9, 5, 'B2', 240], [3, 10, 4, 'B3', 290], [2, 7, 3, 'B4', 250], [0, 22, 10, 'C1', 130], [0, 4, 2, 'C2', 950], [1, 9, 4, 'C3', 110], [0, 2, 0, 'D1'], [0, 2, 0, 'D1'], [0, 1, 0, 'D2'], [0, 3, 0, 'D2'], [0, 2, 0, 'D3']], TOOL = 10, TENTHS = x => [1, 10, 10, 1, 1][THINGS[x]?.[0] || 0], cnt = (x, n) => f(n / TENTHS(x));   // kilos and litres are kept in tenths, so half a kilo can be given out
+// WANT: a thing, how many, who asked for it, then each step with its day and minute. paid: and the amount, and whether there is a bill. bus: and its number, and when it is due. own: the buyer brings it himself. came: and how many
+const WANT = [
+  {x: 2, n: 4, by: 'foreman', ask: [0, 620], paid: [0, 790, 880, 1], own: 1, came: [0, 1090, 4]}, {x: 3, n: 12, by: 'keeper', ask: [1, 585], paid: [1, 745, 1080, 1], bus: [1, 860, 'MP00 P 2107', 1020], came: [2, 610, 12]},
+  {x: 0, n: 6, by: 'keeper', ask: [2, 600], paid: [2, 770, 9900, 1], bus: [2, 880, 'MP00 P 2107', 1020], came: [4, 640, 6]}, {x: 5, n: 6, by: 'keeper', ask: [4, 570], paid: [4, 730, 1740, 1], own: 1, came: [4, 1075, 6]},
+  {x: 1, n: 4, by: 'foreman', ask: [5, 560], paid: [5, 750, 1640, 1], bus: [5, 855, 'MP00 P 2207', 1020]}, {x: 6, n: 5, by: 'keeper', ask: [5, 1010], paid: [6, 700, 1250, 1]}, {x: 4, n: 10, by: 'keeper', ask: [6, 575]},
+];
+// vouch: amount, what for, who spent it, bill or not. purse: cash into the box from the bank (0), given to the buyer (1), brought back by him (2). till: the evening count, first the paper vouchers added up, then the cash in the box
+// moves: thing, out (1), back (2) or counted (3), how many, who, minute, and the machine it is for, or how it came back: fine (0), needs repair (1), scrap (2). Back without a name: from repair. What arrives (0) comes from WANT
+// fab: welders, fitters and helpers, parts that reached a new stage, what held the work up, his finish date. civil: work, his claim, then length, width and height by the tape. iron: size, given (0), back (1) or scrap (2), pieces, length. left: what lies with him of each size, by the tape. All in hundredths
+D.forEach((d, i) => Object.assign(d, {vouch: [], purse: [], moves: [], civil: [], iron: []}, [
+  {vouch: [[180, 0, 3], [450, 1, 4, 1], [300, 2, 2], [500, 3, 2, 1]], purse: [[0, 5000], [1, 3000]], till: [2310, 8970], fab: {men: [3, 2, 3], set: {6: 3}, stop: 0, end: 10}, civil: [[2, 22000, 3000, 75, 950]],
+    moves: [[0, 1, 2, 0, 600, 0], [5, 1, 2, 4, 630], [3, 1, 2, 3, 640], [6, 1, 1, 3, 655], [9, 1, 1, 0, 700, 6], ...[12, 6, 9, 12, 9].map((n, k) => [k, 3, n, , 1110])]},
+  {vouch: [[160, 0, 3], [350, 2, 2], [120, 4, 3, 1], [640, 1, 1, 1]], till: [2350, 7690], fab: {men: [3, 2, 3], set: {0: 5}, stop: 1, end: 10}, civil: [[1, 20000, 4000, 1000, 50]], iron: [[1, 0, 10, 610]],
+    moves: [[4, 1, 2, 0, 590, 5], [5, 1, 2, 4, 615], [3, 1, 2, 3, 640], [6, 1, 1, 3, 650], [8, 1, 1, 0, 700, 6], [10, 1, 1, 4, 705], ...[6, 5, 22, 3, 8].map((n, k) => [k + 5, 3, n, , 1110])]},
+  {vouch: [[190, 0, 3], [500, 3, 2, 1], [280, 2, 0], [260, 1, 4, 1]], purse: [[0, 10000], [1, 10000], [2, 1000]], till: [11480, 7110], fab: {men: [2, 2, 3], set: {1: 3, 6: 4}, stop: 0, end: 12}, civil: [[2, 23000, 3000, 75, 1000]], iron: [[3, 1, 1, 610]],
+    moves: [[0, 1, 4, 0, 580, 0], [1, 1, 1, 0, 600, 4], [2, 1, 1, 0, 640, 5], [3, 1, 2, 3, 650], [5, 1, 2, 4, 660], [6, 1, 1, 3, 665], [7, 1, 4, 0, 700, 6], [12, 1, 1, 4, 720], ...[8, 5, 8, 20, 7].map((n, k) => [k, 3, n, , 1110])]},
+  {},
+  {vouch: [[170, 0, 3], [900, 1, 4, 1], [400, 2, 2]], purse: [[1, 2000]], fab: {men: [3, 2, 2], set: {0: 6, 2: 2}, stop: 2, end: 15}, civil: [[2, 20500, 2700, 75, 1000]], iron: [[2, 0, 4, 610]],
+    moves: [[5, 1, 2, 4, 600], [11, 1, 1, 4, 610], [13, 1, 1, 0, 620], [6, 1, 1, 3, 640], [3, 1, 2, 3, 645], [4, 1, 1, 0, 700, 5], [9, 1, 2, 4, 720], [13, 2, 1, 0, 1080, 0], [11, 2, 1, 4, 1085, 0], ...[[2, 7], [3, 18], [4, 6], [10, 1], [11, 2]].map(([k, n]) => [k, 3, n, , 1110]), [1, 1, 2, 0, 1335, 4]]},
+  {vouch: [[185, 0, 3], [500, 3, 2, 1], [220, 4, 3, 1], [350, 2, 2]], purse: [[0, 10000], [1, 5000], [2, 1500]], till: [2895, 8885], fab: {men: [3, 3, 3], set: {1: 4, 3: 2, 6: 5}, stop: 0, end: 15}, civil: [[2, 31000, 3000, 75, 1000]], iron: [[3, 2, 2, 130], [0, 2, 1, 120]], left: [835, 4930, 4320, 3070, 4880, 415],
+    moves: [[0, 1, 4, 0, 600, 0], [5, 1, 2, 4, 610], [2, 1, 1, 0, 640, 5], [3, 1, 3, 3, 650], [6, 1, 1, 3, 655], [4, 1, 1, 0, 660, 6], [8, 1, 1, 2, 700, 6], [9, 1, 1, 0, 705, 6], [12, 2, 1, 4, 1060, 1], ...[6, 2, 18, 2, 5].map((n, k) => [k + 5, 3, n, , 1110])]},
+  {vouch: [[175, 0, 3], [480, 1, 4, 1], [300, 2, 2]], moves: [[11, 1, 1, 0, 620, 6], [3, 1, 2, 3, 640], [5, 1, 1, 4, 650], [6, 1, 1, 3, 655], [1, 1, 1, 0, 875, 4], [14, 1, 1, 1, 910]]},
+][i]));
+for (const [x, l] of THINGS.entries()) { l[1] *= TENTHS(x); l[2] *= TENTHS(x); }
+for (const w of WANT) { w.n *= TENTHS(w.x); if (w.came) w.came[2] *= TENTHS(w.x); } for (const d of D) for (const m of d.moves) m[2] *= TENTHS(m[0]);
+let VNO = 188;                                                                                       // the next voucher number. It is given when a voucher is saved, and never changes
+D.forEach((d, i) => { d.vouch = d.vouch.map(([a, on, who, bill = 0]) => ({a, on, who, bill, no: VNO++})); for (const w of WANT) { if (w.paid?.[0] === i) w.no = VNO++; if (w.came?.[0] === i) d.moves.push([w.x, 0, w.came[2], , w.came[1]]); } d.moves.sort((a, b) => a[4] - b[4]); });
+// box, buyer: cash in the box and with the buyer when the sample starts. stage: how far each part was. pace: how much of the frame was done after each working day before that, in percent. iron: given, back and scrap of each size, left: the count before the sample. paid: to the civil contractor
+Object.assign(BASE, {box: 8400, buyer: 1150, stage: [4, 2, 1, 1, 0, 0, 2], pace: [1, 3, 5, 7.5, 9.5, 11, 13, 15, 17, 19.5, 21, 24, 26, 28.5, 30.9], iron: [[10370, 610, 0], [21960, 0, 310], [20740, 0, 240], [21960, 0, 0], [4880, 0, 0], [1000, 0, 35]], left: [960, 21640, 1890, 8760, 4880, 415], paid: 520000});
+
+const nameOf = w => w.t || W.things[w.x], busAt = w => W.ofDay(whole(w.bus[0] + Math.floor(w.bus[3] / 1440)), at(w.bus[3]).map(x => x.replace(' ', '\u00a0')));   // when the bus with it is due
+/* what was asked for: asked (0), paid (1), on the bus (2), arrived (3), as it stood on the evening of day i */
+const reached = (w, i) => w.came?.[0] <= i ? 3 : w.bus?.[0] <= i ? 2 : w.paid?.[0] <= i ? 1 : 0, wanted = i => WANT.filter(w => w.ask[0] <= i && reached(w, i) < 3), overdue = i => wanted(i).filter(w => w.paid?.[0] < i);
+/* daily expenses: what the buyer paid makes a voucher by itself, so nobody types it twice */
+const boughtOn = i => WANT.filter(w => w.paid?.[0] === i), paidBuying = i => add(boughtOn(i).map(w => w.paid[2])), vouched = i => add(D[i].vouch.map(v => v.a)), daySpent = i => vouched(i) + paidBuying(i);
+const purse = (i, way) => add(D[i].purse.map(p => p[0] === way ? p[1] : 0)), withBuyer = i => BASE.buyer + add(D.slice(0, i + 1).map((_, k) => purse(k, 1) - purse(k, 2) - paidBuying(k)));
+const boxAt = i => { let k = i; while (k > 0 && !D[k - 1].till) k--; return (k ? D[k - 1].till[1] : BASE.box) + add(D.slice(k, i + 1).map((_, n) => purse(k + n, 0) - purse(k + n, 1) + purse(k + n, 2) - vouched(k + n))); };   // what must be in the box. A count is the truth from then on
+const near = n => Math.abs(n) > 10 ? n : 0, paperGap = i => D[i].till ? near(D[i].till[0] - daySpent(i)) : 0, cashGap = i => D[i].till ? near(D[i].till[1] - boxAt(i)) : 0;   // nobody searches for ten rupees
+/* the store: what lies there, what is out with whom, what waits for repair, and where the count of that day did not agree */
+function store(i) {
+  const n = THINGS.map(x => x[1]), fix = n.map(() => 0), out = []; let apart = [], five = [];
+  D.slice(0, i + 1).forEach((d, day) => { apart = []; five = []; for (const [x, way, k, who, m, how] of d.moves) {
+    if (way === 3) { five.push([x, k, n[x]]); if (k !== n[x]) apart.push([x, k - n[x]]); n[x] = k; continue; }
+    if (way === 1) { n[x] -= k; if (x >= TOOL) out.push({x, who, day, m}); continue; }
+    if (way === 2) { const o = out.findIndex(o => o.x === x && o.who === who); if (who == null) fix[x] -= k; else if (o >= 0) out.splice(o, 1); if (how === 1) fix[x] += k; if (how) continue; }
+    n[x] += k;
+  } });
+  return {n, fix, out, apart, five, low: THINGS.flatMap((x, k) => k < TOOL && n[k] <= x[2] ? [k] : [])};
+}
+/* the frame: every part counts by its weight and its stage. PARTS: metres of each size in one part, in hundredths. KGM: kilograms of one metre, the plate 1.25 m wide */
+const KGM = [24.17, 9.56, 5.91, 4.49, 5.03, 78.5], STAGE = [0, 15, 35, 60, 65, 90, 100], PARTS = [{0: 7200, 5: 320}, {2: 16800, 3: 13200, 5: 150}, {1: 18000}, {1: 4800, 3: 3600}, {1: 4800, 3: 3600}, {2: 4000, 4: 4600, 5: 250}, {0: 1600, 2: 1800, 5: 80}];
+const kgOfIron = (k, m) => m * KGM[k] / 100, PARTKG = PARTS.map(p => add(Object.keys(p).map(k => kgOfIron(k, p[k]))));
+const stages = i => { const s = [...BASE.stage]; D.slice(0, i + 1).forEach(d => Object.assign(s, d.fab?.set)); return s; }, frame = i => { const s = stages(i); return add(PARTKG.map((kg, k) => kg * STAGE[s[k]])) / add(PARTKG); };
+const fabDay = i => { while (i >= 0 && !D[i].fab) i--; return i; };                               // the last day he was asked
+function frameEnds(i) {   // the day the rest is done at the speed of the last ten working days. No work on Sundays
+  const k = fabDay(i), l = [...BASE.pace, ...D.slice(0, k + 1).flatMap((d, n) => d.fab ? [frame(n)] : [])]; let n = Math.ceil((100 - l.at(-1)) / Math.max((l.at(-1) - l.at(-11)) / 10, .1)), day = k;
+  while (n > 0) if (++day % 7 !== 3) n--;
+  return day;
+}
+const frameLate = i => { const k = fabDay(i); return k < 0 ? 0 : Math.max(frameEnds(i) - D[k].fab.end, 0); };
+function iron(i) {   // each size on the day it was last measured: what was given is back, scrap, built in, or lies with him. The rest is missing. One size is never set against another
+  let c = i; while (c >= 0 && !D[c].left) c--;
+  const s = stages(c), sum = BASE.iron.map(x => [...x]), here = c < 0 ? BASE.left : D[c].left; D.slice(0, c + 1).forEach(d => d.iron.forEach(([k, way, n, m]) => sum[k][way] += n * m));
+  return {day: c, l: sum.map(([given, back, scrap], k) => { const used = add(PARTS.map((p, n) => s[n] > 1 && p[k] || 0)), gone = given - back - scrap - used - here[k]; return {given, back, scrap, used, here: here[k], gone, kg: Math.round(kgOfIron(k, gone)), bad: Math.abs(gone) > given * .01}; })};
+}
+/* civil work: unit (cubic or square feet), agreed, rupees for one, measured before the sample. Only what the tape says is paid for */
+const CIVIL = [[0, 490000, 8, 490000], [0, 185000, 180, 164000], [0, 295000, 158, 110000], [1, 600000, 21, 0], [1, 440000, 52, 0]];
+const taped = ([x, , a, b, c]) => Math.round(CIVIL[x][0] ? a * b / 100 : a * b * c / 1e4), builtTo = (i, x) => CIVIL[x][3] + add(D.slice(0, i + 1).flatMap(d => d.civil.filter(c => c[0] === x).map(taped)));
+const overClaim = c => c[1] - taped(c) > taped(c) * .05 ? c[1] - taped(c) : 0;                       // up to 5% apart is measuring, not claiming
 
 /* ---------- Parts ---------- */
 const lotCaps = (full, part = 0, of = 0) => `<span class="caps ${of > 12 ? 'many' : ''}">${Array.from({length: Math.max(of, full + (part > 0))}, (_, k) => k < full ? '<i class="on"></i>' : k === full && part ? `<i class="part" style="--p:${Math.round(part * 100)}%"></i>` : '<i></i>').join('')}</span>`;
@@ -763,7 +837,7 @@ const lookRow = l => row(l, '', 'amber');
 const goBtn = (word, attr, icon = 'go') => `<button class="go" ${attr}><span>${h(word)}</span><i>${ic(icon)}</i></button>`, askBtn = () => goBtn(W.askTitle, 'data-ask="0"', 'chat');
 const sec = (title, body, quiet) => `<div class="sec"><h2 ${quiet ? '' : say(title)}>${h(title)}</h2>${body}</div>`;
 const list = (rows, end = '') => `<div class="card list"><ul>${rows.join('')}</ul>${end}</div>`;
-const chip = (x, bad) => `<span class="chip ${bad ? 'amber' : ''}">${ic(bad ? 'bang' : 'tick')}${h(x)}</span>`;
+const chip = (x, bad) => `<span class="chip ${bad ? 'amber' : ''}">${ic(bad ? 'bang' : 'tick')}<span>${h(x)}</span></span>`;
 const gapWord = x => [W.shortBy, () => W.matched, W.overBy][state(x) + 1](q(Math.abs(gapOf(x)))), gapChip = x => chip(gapWord(x), state(x)), gapMark = x => `<b class="gap ${state(x) ? 'amber' : ''}">${(gapOf(x) < 0 ? '−' : gapOf(x) ? '+' : '') + q(Math.abs(gapOf(x)))}</b>`;
 const head = (small, big, under = '') => `<div class="hello"><p class="soft">${h(small)}</p><h1 ${say(big)}>${h(big)}</h1>${under && `<div class="st">${under}</div>`}</div>`;
 const titled = (x, i, big, under) => head([0, 1].map(l => `${x[l]}, ${short(i)[l]}`), big, under), amt = n => `<span class="amt">${h(rs(n))}</span>`;
@@ -775,7 +849,6 @@ const shot = (label, pic, nums) => `<span class="shot ${pic ? 'real' : ''}" role
 const strip = (i, p, shifts = [0, 1]) => `<span class="run" aria-hidden="true">${shifts.map(s => {
   const [a, b] = SHIFT[s], pos = m => Math.min(Math.max((m - a) / (b - a) * 100, 0), 100), l = stopsOf(i, p, s).map(x => [pos(x[1]), pos(x[1] + took(x))]).sort((x, y) => x[0] - y[0]);
   return `<i style="background:linear-gradient(90deg,${l.map(x => `var(--on) 0 ${x[0].toFixed(1)}%,var(--halt) 0 ${x[1].toFixed(1)}%,`).join('')}var(--on) 0 ${pos(i < TODAY ? b : s ? a : upTo()).toFixed(1)}%,var(--off) 0)"></i>`; }).join('')}</span>`;
-const WHY = ['bolt', 'bang', 'grain', 'bin', 'sack', 'person', 'clock', 'chat'], oddOf = h => words2(...h.odd.map(k => k === 5 && h.note || W.odds[k]));   // the sign of each reason; what was not normal at the handover
 const owedAll = i => add(GANGS.map(g => dueTo(i, g)));
 const bothRan = i => [0, 1].map(l => W.plants.map((x, p) => (p && !l ? x[l].toLowerCase() : x[l]) + ' ' + dur(ran(i, p))[l]).join(', '));
 const stripKey = () => `<span class="run key">${W.shift.map(x => `<small>${t(x)}</small>`).join('')}</span>`;
@@ -810,8 +883,9 @@ const page = {
   money(i) {
     const due = unpaidOn(i), sum = add(due.map(b => leftOf(b, i))), inc = income(i), out = D.slice(0, i + 1).flatMap((d, k) => d.spent.map(x => ({i: 'bill', t: x[3] ? W.advance : W.spentOn[x[1]], s: x[2] == null ? short(k) : words2(W.gangN(x[2]), whole(k)), fig: rs(x[0])}))).reverse();
     return titled(W.tabs.money, i, W.payHead(sum), `<div style="flex:1">${lotCaps(paidOn(i), 0, paidOn(i) + due.length)}<p class="soft" style="margin-top:10px">${t(W.bills(due.length, paidOn(i)))}</p></div>`)
-      + (due.length ? sec(W.unpaidTitle, list(due.map(b => row({i: 'money', t: short(b.day), s: W.ago(i - b.day), fig: rs(leftOf(b, i)), go: `data-open="bill" data-n="${BILLS.indexOf(b)}"`}, undefined, i - b.day > 4 ? 'amber' : 'lav')))) : '')
+      + (due.length ? sec(W.unpaidTitle, list(due.map(b => row({i: 'money', t: short(b.day), s: words2(b.rice && W.brought, W.ago(i - b.day)), fig: rs(leftOf(b, i)), go: `data-open="bill" data-n="${BILLS.indexOf(b)}"`}, undefined, i - b.day > 4 ? 'amber' : 'lav')))) : '')
       + sec(W.spentOn[2], list([row({i: 'gang', t: W.dueAll, fig: rs(owedAll(i)), go: 'data-go="labour"'})]))
+      + sec(W.costTool, list([row({i: 'bill', t: W.vouchersN(D[i].vouch.length + boughtOn(i).length), fig: rs(daySpent(i)), go: 'data-go="expenses"'}), row({i: 'person', t: W.withBuyer, fig: rs(withBuyer(i)), go: 'data-go="expenses"'})]))
       + sec(W.got, list(inc.length ? inc.map(x => row({i: 'sack', t: x.t, s: short(x.day), fig: rs(x.a)})) : [row({i: 'money', t: W.noneGot})])) + (out.length ? sec(W.spentHead, list(out.map(x => row(x)))) : '');
   },
   tools(i) {
@@ -819,50 +893,11 @@ const page = {
     return head(W.toolsSub, W.tabs.tools) + `<div class="sec" style="padding-top:16px">${list([
       go('plants', 'mill', W.plantTool, d.off ? W.off : bothRan(i)), go('trucks', 'truck', W.tabs.trucks, W.trucksIn(d.trucks.length)), go('stock', 'sack', W.tabs.stock, W.workHead(daysLeft(i))),
       go('money', 'money', W.tabs.money, W.payHead(add(unpaidOn(i).map(b => leftOf(b, i))))), go('labour', 'gang', W.labourTool, W.payHead(owedAll(i))), go('bags', 'bags', W.sackTool, W.sackHead(sacks(i).pc)), go('lots', 'hall', W.govTool, W.owedHead(LOTS - sentBy(i))), go('lab', 'lab', W.roles.labdesk, d.off ? W.off : W.labHead(pc(lab(d).v[9]))),
-      go('duty', 'grid', W.dutyTool, W.dutyS), go('who', 'person', W.staffTool, n == null ? W.noPeople : W.whoHead(n, STAFF)),
-go('people', 'sun', W.canOpen, W.canHead(PEOPLE.filter(p => !p.r).length))])}</div>` + sec(W.comesNext, list(W.nextTools.map(([icon, name, what]) => row({i: icon, t: name, s: what}, '', ''))));
-  },
-  /* pages behind Today */
-  plants(i) {
-    const d = D[i], now = i === TODAY; if (d.off) return titled(W.both, i, W.off);
-    const all = lost(i, 0) + lost(i, 1), sum = ran(i, 0) + ran(i, 1), shifts = now ? [0] : [0, 1], x = now && standing()[0];
-    return titled(W.both, i, now ? W.ranNow(sum) : W.ranOf(sum), chip(x ? W.stands(W.plants[x[0]], at(x[1])) : all ? W.stood(all, 0, all <= (sum + all) * .1) : W.noStops, x || all > (sum + all) * .1)) + `<div class="stack">${[0, 1].map(p => {
-      const run = s => d.runs.find(r => r.p === p && r.s === s), l = reasons(i, p), each = (name, get, any = x => x) => { const v = shifts.map(s => get(run(s), s)); return v.some(any) && [t(name), ...v.map(x => typeof x === 'object' ? t(x) : f(x))]; };
-      return `<div class="card box plant" ${say(W.plants[p], [0, 1].map(k => long(ran(i, p))[k] + ' ' + (now ? W.ran2 : W.ran1)[k]), l.length ? W.stood(lost(i, p), 1) : W.noStops)}><div class="hd"><h2>${t(W.plants[p])}</h2>${dot('mill', 'lav')}</div><span class="num">${t(dur(ran(i, p)))}</span><span class="lbl">${t(now ? W.ran2 : W.ran1)}</span>${strip(i, p)}${stripKey()}
-        ${l.length ? `<h3>${t(W.lostBy)}</h3><ul class="list flat">${l.map(({t: why, m, x}) => `<li ${say(why, long(m))}>${dot(WHY[x[0][3]] || 'clock', 'amber')}<span><span class="lbl">${t(why)}</span><span class="soft">${t(x.length > 1 ? W.times(x.length) : x[0][2] == null ? at(x[0][1]) : W.fromTo(at(x[0][1]), at(x[0][2])))}</span>${x[0][3] == null ? '' : `<span class="soft">${t(W.seesTo(W.sees[x[0][3]]))}</span>`}</span><span class="amt">${t(dur(m))}</span></li>`).join('')}</ul>` : ''}
-        <h3>${t(W.byShift)}</h3>${table([null, ...shifts.map(s => W.shift[s])], [each(W.ranRow, (r, s) => dur(ran(i, p, s)), () => 1), each(W.supervisor, (r, s) => dutyOf(i).at[p * 2 + s].s + 1), each(W.contractor, (r, s) => { const x = 'ABC'[dutyOf(i).at[p * 2 + s].g]; return [x, x]; }), ...KINDS.map((_, k) => each(words2(W.paddy, low(W.kinds[k])), r => r.cut[k])), each(W.riceFilled, r => filled(r, 'rice')), each([0, 1].map(j => W.brought[j] + ', ' + W.units[1][j]), r => [q(r.brought), q(r.brought)], x => parseFloat(x[0])), each(W.polishers, r => r.pol), each(W.silky, r => W.onOff[+r.silky], () => 1)].filter(Boolean))}</div>`; }).join('')}</div>`
-      + `<div class="sec" style="padding-top:14px">${now && T.hand ? list([row({i: T.hand.seen ? 'tick' : 'clock', t: W.handed(W.plants[0], at(T.hand.at), T.hand.seen && at(T.hand.seen)), s: T.hand.odd.length && oddOf(T.hand)}, '', T.hand.seen ? 'lime' : 'lav')]) : ''}<p class="foot">${t(W.dayNight)}</p></div>`;
-  },
-  lots(i) {
-    const mine = lotsBy(i), sent = sentBy(i), owe = LOTS - sent, days = LAST - i, need = Math.ceil(owe * (i + 1) / Math.max(sent, 1)), late = need > days, next = FIRST + mine.length, ready = Math.floor(stock(i).rice[3] / LOT);
-    return titled(W.govLots, i, W.owedHead(owe), chip(late ? W.behind : W.inTime, late) + `<span class="soft">${t(W.sentLots(sent, LOTS))}</span>`)
-      + `<div class="stack"><div class="card box lav" ${say(days, W.daysLeft, words2([0, 1].map(l => need + ' ' + W.daysNeed[l])))}>${lotCaps(sent, 0, LOTS)}<div class="flow"><span><b>${days}</b>${t(W.daysLeft)}</span><span><b>${need}</b>${t(W.daysNeed)}</span><span><b>${t([date(LAST, {day: 'numeric', month: 'short'})[0], short(LAST)[1]])}</b>${t(W.lastDate)}</span></div><p class="soft" style="margin-top:12px">${t(W.pace)}</p></div></div>`
-      + sec(W.eachLot, list([...mine.reverse().map(k => { const g = GOV[k].filter(x => x <= i), n = g.length, bad = GOV[k].bad <= i; return row({i: bad ? 'bang' : n > 4 ? 'tick' : 'hall', t: W.lotN(k), s: bad ? W.stepOn(W.refused, short(GOV[k].bad)) : W.stepOn(W.lotStep[n - 1], short(g[n - 1]))}, `<span class="mini">${lotCaps(n, 0, 5)}</span>`, bad ? 'amber' : n > 4 ? 'lime' : 'lav'); }),
-        next < FIRST + LOTS && row({i: 'sack', t: W.lotsN(next, FIRST + LOTS - 1), s: W.notSentYet(ready)}, '', '')].filter(Boolean)));
-  },
-  who(i) {
-    const n = came(i), l = crew(i);
-    if (n == null) return titled(W.tabs.today, i, W.noPeople) + `<div class="sec">${list([lookRow({i: 'person', t: W.noPeople, s: W.notYet})])}</div>`;
-    return titled(dayName(i), i, W.whoHead(n, STAFF), `<span class="soft">${t(W.labour(D[i].men))}</span>`)
-      + `<div class="sec" style="padding-top:18px">${list(l.map((x, k) => ({x, k})).sort((a, b) => !!a.x - !!b.x).map(({x, k}) => row({i: 'person', t: W.crew[k], s: !x ? W.didNot : x[1] ? W.fromTo(at(x[0]), at(x[1])) : W.inSince(at(x[0])), quiet: x?.[1]}, '', x ? 'lav' : 'amber')))}<p class="foot">${t(W.gateNote)}</p></div>`;
-  },
-  lab(i) {
-    if (D[i].off) return titled(W.roles.labdesk, i, W.off);
-    const d = D[i], {v, chem, p, r} = lab(d); if (!v.length) return titled(W.roles.labdesk, i, W.noLab);
-    const bad = v[9] > 250, done = Object.keys(CHECK).filter(k => (GOV[k]?.[0] ?? TODAY) <= i).reverse(), top = Math.max(...v.slice(3), 400), names = [W.husker(1), W.husker(2), W.polisher(1), W.polisher(2), W.polisher(3), W.silky, W.final];
-    return titled(W.roles.labdesk, i, W.labHead(pc(v[9])), chip(bad ? W.beyond : W.within, bad))
-      + `<div class="stack"><div class="card box"><h2 ${say(W.threeTimes)}>${t(W.threeTimes)}</h2>${table([null, ...W.plants], DUE.map((_, r) => [t(W.rounds[r]), ...d.labs[r].map(x => x?.v ? pc(x.v[9]) + '%' : t(x ? W.stood1 : i < TODAY ? W.missing1 : W.notYet1))]))}<p class="foot">${t(W.threeNote)}</p></div>
-      <div class="card box lav"><h2 ${say(W.eachStep)}>${t(W.eachStep)}</h2><p class="soft">${t(words2(W.plants[p], W.rounds[r]))}</p><ul class="made">${names.map((x, k) => `<li ${say(x, pc(v[k + 3]) + '%')}><span>${t(x)}<b>${pc(v[k + 3])}%</b></span><span class="caps"><i class="part" style="--p:${(v[k + 3] / top * 100).toFixed()}%"></i></span></li>`).join('')}</ul></div></div>
-      <div class="sec" style="padding-top:12px">${list([row({i: 'grain', t: W.moistOf(W.paddy), s: W.upTo22, fig: pc(v[0]) + '%'}), row({i: 'sack', t: W.moistOf(W.rice), s: W.good, fig: pc(v[1]) + '%'}), row({i: 'lab', t: W.disc, s: W.badGrain, fig: pc(v[2]) + '%'}), row({i: chem ? 'bang' : 'tick', t: W.chem, s: W.chemIs[chem]}, '', chem ? 'amber' : 'lime')])}<p class="foot">${t(W.limit)} ${t(W.byLab)}</p></div>` + (done.length ? sec(W.beforeGo, list(done.map(k => { const c = CHECK[k], x = fitOf(c); return row({i: x ? 'bang' : 'tick', t: W.lotN(k), s: W.checkIs(pc(c[0]), pc(c[1]), pc(c[2]), c[3])}, `<span class="chip ${x ? 'amber' : ''}">${t(W.fits[x])}</span>`, x ? 'amber' : 'lime'); }))) : '');
-  },
-  people() {
-    const rows = f => PEOPLE.map((p, n) => f(p) && row({i: 'person', t: p.t, s: p.link ? W.linkSent : p.r ? W.does[p.r] : words2(W.inLang[p.lang], W['money' + (1 - p.money)]), go: `data-open="person" data-n="${n}"`, quiet: p.r}, ic('go'))).filter(Boolean);
-    return head(W.canOpen, W.canHead(PEOPLE.filter(p => !p.r).length), `<span class="soft">${t(W.youDecide)}</span>`)
-      + sec(W.readers, list(rows(p => !p.r), goBtn(W.addOne, 'data-open="add"', 'plus'))) + sec(W.writers, list(rows(p => p.r)), 1)
-      + sec(W.changes, list(CHANGES.slice(0, 5).map(([d, w, x]) => row({i: w === 'added' ? 'plus' : w === 'removed' ? 'x' : 'person', t: W[w](x), s: short(d)}, '', ''))));
+      go('expenses', 'bill', W.costTool, W.spentDay(daySpent(i))), go('store', 'box', W.storeTool, W.lowHead(store(i).low.length)), go('works', 'beam', W.workTool, W.frameHead(Math.floor(frame(i)))),
+      go('duty', 'grid', W.dutyTool, W.dutyS), go('who', 'person', W.staffTool, n == null ? W.noPeople : W.whoHead(n, STAFF)), go('people', 'sun', W.canOpen, W.canHead(PEOPLE.filter(p => !p.r).length))])}</div>` + sec(W.comesNext, list(W.nextTools.map(([icon, name, what]) => row({i: icon, t: name, s: what}, '', ''))));
   },
 };
-const LATER = ['labour', 'bags', 'duty']; for (const x of LATER) page[x] = () => head(W.toolsSub, W.loading);           // these come with the second file, a moment after this one
+const LATER = ['plants', 'lots', 'who', 'lab', 'people', 'labour', 'bags', 'duty', 'expenses', 'store', 'works']; for (const x of LATER) page[x] = () => head(W.toolsSub, W.loading);           // these come with the second file, a moment after this one
 function sums(i) {   // the stock page's figures: large in the chosen unit, small in the other
   const u = S.unit, s = stock(i, u), o = stock(i, 1 - u), n = [f, q][u], m = [f, q][1 - u], bags = stock(i).rice[3], lots = Math.floor(bags / LOT), over = bags % LOT, owe = LOTS - sentBy(i);
   const both = p => two(n(s[p][3]), W.units[u], W.units[1 - u].map(x => m(o[p][3]) + ' ' + x)), sign = (c, x) => (x ? c : '') + n(x);
@@ -888,7 +923,7 @@ const table = (hd, rows) => `<table><thead><tr>${hd.map(x => x ? `<th scope="col
 function rest(i) {
   if (i > TODAY) { const l = jobs(T.plan); return `<div class="sec" style="padding-top:14px">${list(l.length ? l.map(x => row(x)) : [row({i: 'sun', t: W.sundayOff})])}<p class="foot">${t(W.planBy)}</p></div>`; }
   const d = D[i], s = stock(i), l = look(i), less = off(d.trucks, -1), more = off(d.trucks, 1), n = d.trucks.length, lots = Math.floor(s.rice[3] / LOT), due = unpaidOn(i), sum = add(due.map(b => leftOf(b, i))), top = Math.max(...D.map(cutOf)), owe = LOTS - sentBy(i), next = jobs(d.plan);
-  const pay = d.off ? 0 : labourOn(i), sack = sacks(i), did = l.filter((x, k) => !x.no && !x.next && !(x.i === 'truck' && !k)), not = l.filter(x => x.no), rice = made(d, 'rice'), who = came(i), fin = lab(d).v[9], inc = income(i).filter(x => x.day === i), got = add(inc.map(x => x.a)), gotT = !got ? W.noneGot : inc.length > 1 ? W.got : inc[0].t;
+  const pay = d.off ? 0 : labourOn(i), sack = sacks(i), did = l.filter((x, k) => !x.no && !x.next && !(x.i === 'truck' && !k)), not = l.filter(x => x.no), rice = made(d, 'rice'), who = came(i), fin = lab(d).v[9], inc = income(i).filter(x => x.day === i), got = add(inc.map(x => x.a)), gotT = !got ? W.noneGot : inc.length > 1 ? W.got : inc[0].t, low = store(i).low.length, slow = frameLate(i);
   const load = d.outs[0] && (d.outs[0].lot ? W.lotTo(d.outs[0].lot, W.to[d.outs[0].to]) : words2(W[d.outs[0].w], d.outs[0].n && W.bagsN(d.outs[0].n)));
   const tile = (go, icon, said, body, c = '') => `<button class="tile ${c}" ${go} ${said}>${dot(icon, c && 'white')}${body}</button>`;
   return pair([two(f(s.paddy[3]), W.paddyHave(s.paddy[3]), W.workLeft(daysLeft(i))), say(f(s.paddy[3]), W.paddyHave(s.paddy[3]), W.workLeft(daysLeft(i)))], [two(f(s.rice[3]), W.riceHave(s.rice[3]), W.ready(lots)), say(f(s.rice[3]), W.riceHave(s.rice[3]), W.ready(lots))], dot('out', 'lav'), 'button', 'data-go="stock"')
@@ -901,12 +936,13 @@ function rest(i) {
     ${pay ? tile('data-go="labour"', 'gang', say(rs(pay), W.labourPay, W.forBags(add(worked(i).flat()))), two(rs(pay), W.labourPay, W.forBags(add(worked(i).flat())))) : ''}
     ${tile('data-go="lots"', 'hall', say(owe, W.owed(owe)), two(owe, W.owed(owe)) + lotCaps(sentBy(i), 0, LOTS))}
     ${d.off ? '' : tile('data-go="bags"', 'bags', say(sack.pc + '%', W.ofSacks, sack.pc < 75 ? W.line75 : W.over75), two(sack.pc + '%', W.ofSacks) + chip(sack.pc < 75 ? W.line75 : W.over75, sack.pc < 75))}
-    ${d.off ? '' : tile('data-go="lab"', 'lab', say(W.labHead(pc(fin)), fin > 250 ? W.beyond : W.within), two(pc(fin) + '%', W.inFinal) + chip(fin > 250 ? W.beyond : W.within, fin > 250))}</div>`)
+    ${d.off ? '' : tile('data-go="lab"', 'lab', say(W.labHead(pc(fin)), fin > 250 ? W.beyond : W.within), two(pc(fin) + '%', W.inFinal) + chip(fin > 250 ? W.beyond : W.within, fin > 250))}</div><div style="height:12px"></div>${list([!d.off && row({i: 'bill', t: W.costTool, s: W.vouchersN(d.vouch.length + boughtOn(i).length), fig: rs(daySpent(i)), go: 'data-go="expenses"'}), row({i: 'box', t: W.storeTool, s: W.lowHead(low), go: 'data-go="store"'}, ic('go'), low ? 'amber' : 'lav'),
+      row({i: 'beam', t: W.workTool, s: words2(W.frameHead(Math.floor(frame(i))), slow && W.lateBy(slow)), go: 'data-go="works"'}, ic('go'), slow ? 'amber' : 'lav')].filter(Boolean))}`)
   + sec(W.missed, list(not.length ? not.map(lookRow) : [row({i: 'tick', t: W.nothing}, '', 'lime')], askBtn()))
   + `<div class="sec"><div class="card week"><div class="hd"><h2>${t(W.week)}</h2><span class="soft">${t(W.weekOf)}</span></div><div class="bars">${D.map((x, k) => `<button data-day="${k}" aria-pressed="${k === i}" aria-label="${t(weekday(k))}, ${t(W.cut(cutOf(x)))}"><small>${f(cutOf(x))}</small><span class="${x.shut ? '' : 'open'}"><i style="--h:${(cutOf(x) / top).toFixed(3)};--n:${k}"></i></span>${t(date(k, {weekday: 'short'}))}</button>`).join('')}</div><p class="foot">${t(W.striped)}</p></div></div>`
   + `<div class="sec" style="padding-top:12px"><button class="card money" data-go="money"><span class="hd" ${say(W.toPay, rs(sum), W.bills(due.length, paidOn(i)))}><span><span class="soft">${t(W.toPay)}</span><span class="num">${h(rs(sum))}</span><span class="soft">${t(W.bills(due.length, paidOn(i)))}</span></span>${dot('out', 'lime')}</span>${lotCaps(paidOn(i), 0, paidOn(i) + due.length)}
     <span class="got" ${say(gotT, got && rs(got))}>${dot('money')}<span><span class="lbl">${t(gotT)}</span>${got && inc.length < 2 ? `<span class="soft">${t(W.got)}</span>` : ''}</span>${got ? amt(got) : ''}</span></button></div>`
-  + sec(i === TODAY ? W.coming : W.comingPast, list([...l.filter(x => x.next).map(lookRow), i === TODAY && row({i: 'mill', t: W.nightOn, s: W.fullAt}), ...next.length ? next.map(x => row(x)) : [row({i: 'sun', t: W.sundayOff})]].filter(Boolean)))
+  + sec(i === TODAY ? W.coming : W.comingPast, list([...l.filter(x => x.next).map(lookRow), i === TODAY && row({i: 'mill', t: W.nightOn, s: W.fullAt}), ...wanted(i).filter(w => reached(w, i) === 2 && w.bus[0] === i).map(w => row({i: 'bus', t: nameOf(w), s: W.byBus(busAt(w))})), ...next.length ? next.map(x => row(x)) : [row({i: 'sun', t: W.sundayOff})]].filter(Boolean)))
   + `<div class="sec" style="padding-top:12px"><div class="card list"><ul><li class="tap"><button data-go="people">${line({i: 'person', t: W.canOpen, s: W.canHead(PEOPLE.filter(p => !p.r).length)}, ic('go'), '')}</button></li></ul></div></div><p class="note">${t(W.note)}</p>`;
 }
 function drawDay() {
@@ -984,18 +1020,15 @@ async function listen() {
   hush(); bar();
 }
 /* ---------- The staff side, as far as the family side has to know it. The rest comes with staff.js ---------- */
-const ROLE = {plant: {i: 'mill', l: ['stop', 'cut', 'fill', 'meter', 'set', 'rerun', 'hand']}, foreman: {i: 'grid', l: ['shift']}, gate: {i: 'clock', l: ['gatein']}, register: {i: 'truck', l: ['truckin', 'ricein', 'truckout', 'reach']}, bagman: {i: 'bags', l: ['print', 'giveback']}, head: {i: 'person', l: ['count', 'slip', 'govt', 'close', 'news']}, cash: {i: 'money', l: ['bill', 'pay', 'got', 'spent']}, labdesk: {i: 'lab', l: ['morning', 'noon', 'evening', 'lotcheck']}, join: {i: 'person', l: []}};
+const ROLE = {plant: {i: 'mill', l: ['stop', 'cut', 'fill', 'meter', 'set', 'rerun', 'hand']}, foreman: {i: 'grid', l: ['shift', 'need', 'landed']}, gate: {i: 'clock', l: ['gatein']}, register: {i: 'truck', l: ['truckin', 'ricein', 'truckout', 'reach']}, bagman: {i: 'bags', l: ['print', 'giveback']}, head: {i: 'person', l: ['count', 'slip', 'govt', 'close', 'news']}, cash: {i: 'money', l: ['bill', 'pay', 'got', 'spent', 'tobuyer', 'evecash']}, labdesk: {i: 'lab', l: ['morning', 'noon', 'evening', 'lotcheck']}, buyer: {i: 'bus', l: ['buy', 'bus']}, daily: {i: 'bill', l: ['voucher']}, keeper: {i: 'box', l: ['ask', 'arrive', 'sout', 'sback', 'scount']}, site: {i: 'beam', l: ['fab', 'civil', 'iron', 'ironcount']}, join: {i: 'person', l: []}};
 const roleOf = x => Object.keys(ROLE).find(r => r === x || ROLE[r].l.includes(x));
-const ENTRY = {}, SHEET = {}, FACT = {
-  pick: (x, v) => `<div class="picks">${x.o.map((o, k) => `<button data-fact="${x.k}" data-v="${k}" aria-pressed="${v === k}">${h(o)}</button>`).join('')}</div>`,
-};
+const ENTRY = {}, SHEET = {}, FACT = {};
 let E, desk = () => 0;
 
 
 /* ---------- Sheets ---------- */
 let FORM = {};   // what is being filled in on an open sheet
 const counts3 = (cut, [a, b]) => `<div class="flow three">${[[cut, W.roles.plant], [a, W.labourBook], [b, W.empty]].map(([n, x]) => `<span><b>${n == null ? '–' : f(n)}</b>${t(x)}</span>`).join('')}</div>`;
-const label = (x, body) => `<h3>${t(x)}</h3>${body}`;
 function sheet(kind, pick = 0, host = '#family') {
   const i = Math.min(S.day, TODAY), d = D[i], s = stock(i), el = $('#sheet');
   const own = {
@@ -1015,9 +1048,6 @@ function sheet(kind, pick = 0, host = '#family') {
       return [W.billOf(short(b.day)), `<div class="shots one">${shot(W.photoBill, b.pic, b.typed ? null : [b.no, q(b.kg), f(b.sum)])}</div>` + pair([two(q(b.kg), W.onBill), ''], [two(q(b.at), W.arrivedKg), ''], gapMark(v))
         + `<p class="hint ${bad ? 'amber' : ''}">${ic(bad ? 'bang' : 'tick')}${t(bad ? W.billMore(q(gapOf(v))) : W.billSame)}</p>` + fact(W.amount, rs(b.sum)) + b.pays.filter(p => p[0] <= i).map(p => fact(W.paidBy(short(p[0]), W.ways[p[2]]), rs(p[1]))).join('') + fact(W.leftPay, rs(leftOf(b, i))) + `<p class="foot">${t(W.addsUp)}</p>`]; },
     roles: () => { const now = S.screen === 'family' ? 'family' : roleOf(S.at); return [W.openAs, `<div class="pick">${Object.keys(W.roles).filter(r => host === '#family' || r !== 'family' || !wide.matches).map(r => `<button data-go="${r === 'family' ? 'today' : r}" aria-pressed="${r === now}">${dot(ROLE[r]?.i || 'sun', 'lav')}<span>${t(W.roles[r])}<small class="soft">${t(W.does[r])}</small></span></button>`).join('')}</div>`]; },
-    person: () => { const p = FORM = PEOPLE[pick]; return [p.t, label(W.startIn, FACT.pick({k: 'lang', o: W.inLang}, p.lang)) + (p.r || pick < 2 ? '' : label(W.seesMoney, FACT.pick({k: 'money', o: W.yesNo}, p.money))) + (pick < 2 ? `<p class="foot">${t(W.youDecide)}</p>` : `<button class="plain wide" data-act="off">${ic('x')}${t(W.takeOff)}</button>`)]; },
-    add: () => { if (FORM.kind !== 'add') FORM = {kind: 'add', name: '', will: 0, lang: 0, money: 1}; return [W.addOne, label(W.theirName, `<input class="field" data-fact="name" value="${FORM.name}" autocomplete="off" maxlength="24" aria-label="${t(W.theirName)}">`)
-      + label(W.theyWill, FACT.pick({k: 'will', o: [W.theyRead, ...Object.values(W.roles).slice(1, -1)]}, FORM.will)) + label(W.startIn, FACT.pick({k: 'lang', o: W.inLang}, FORM.lang)) + (FORM.will ? '' : label(W.seesMoney, FACT.pick({k: 'money', o: W.yesNo}, FORM.money))) + `<p class="foot">${t(W.linkIs)}</p>` + goBtn(W.makeLink, 'data-act="link"')]; },
   }, make = own[kind] || SHEET[kind]; if (!make) return;                     // a few sheets come with the second file
   const [title, body] = make(pick, i, d), m = $('#toast'), home = el.open ? m.parentNode : document.body; el.innerHTML = `<div class="head"><h2 id="sheetTitle">${t(title)}</h2><button class="dot" data-act="close" aria-label="${t(W.close)}">${ic('x')}</button></div>${body}`; el.dataset.kind = kind; el.dataset.pick = pick; el.dataset.host = host;
   home.append(m); if (el.open) return;                                     // the message box may have been standing in the sheet: it must outlive the redraw
@@ -1068,25 +1098,9 @@ function go(x) {
 const back = x => history.state?.from === x ? history.back() : go(x);
 
 /* What the taps change */
-function tapFact(k, v) {
-  v = /^\d+$/.test(v) ? +v : v;
-  if ($('#sheet').open) {
-    if (FORM.t && FORM[k] !== v && CHANGES[0][2] !== FORM.t) CHANGES.unshift([TODAY, 'changed', FORM.t]);
-    FORM[k] = v; again(); return FORM.t ? draw() : desk();
-  }
-  E.f[k] = v; if (E.miss === k || E.miss === 'what') E.miss = ''; navigator.vibrate?.(8); desk();
-}
 const act = {
   listen, send: () => toast(W.notSent), close: () => $('#sheet').close(), roles: b => sheet('roles', 0, b.id === 'who' ? '#staff' : '#family'), up: () => W.tabs[history.state?.from] ? history.back() : go('today'),
   seen: () => { NEWS = null; drawDay(); }, undo: () => { $('#toast').classList.remove('on'); undone(); },
-  off: () => {
-    const p = FORM, n = PEOPLE.indexOf(p), c = [TODAY, 'removed', p.t]; PEOPLE.splice(n, 1); CHANGES.unshift(c); $('#sheet').close(); draw();
-    toast(W.taken(p.t), () => { PEOPLE.splice(n, 0, p); CHANGES.splice(CHANGES.indexOf(c), 1); draw(); });
-  },
-  call: () => toast(W.noCall), link: () => {
-    const x = FORM, n = (x.name || '').trim(); if (!n) { $('#sheet .field').focus(); return toast(W.typeIt); }
-    const p = {t: [n, n], lang: x.lang, money: x.money, r: Object.keys(W.roles)[x.will || -1], link: 1}; PEOPLE.push(p); CHANGES.unshift([TODAY, 'added', p.t]); FORM = {}; $('#sheet').close(); draw(); toast(W.notSent, () => go('join'), W.seeTheirs);
-  },
 };
 document.addEventListener('click', e => {
   const b = e.target.closest('button');
@@ -1110,19 +1124,14 @@ document.addEventListener('click', e => {
   else if (x.key && (e.detail === 0 || x.key === 'none')) key(x.key);        // keyboard and screen reader; fingers are handled below, on touch
   else if (b.id === 'next') next();
 });
-document.addEventListener('input', e => {
-  const b = e.target, k = b.dataset.fact; if (!k) return;
-  const v = b.matches('.plate') ? b.value.toUpperCase().replace(/[^A-Z0-9 -]/g, '') : clean(b.value); ($('#sheet').open ? FORM : E.f)[k] = v;
-  $$(`[data-fact="${k}"][data-v]`).forEach(o => o.setAttribute('aria-pressed', o.dataset.v === v));
-});
 document.addEventListener('keydown', e => { if (e.key === 'Enter' && e.target.matches('input')) e.target.blur(); });
 addEventListener('hashchange', () => { if ($('#sheet').open) $('#sheet').close(); hush(); ys[place()] = phone().scrollTop; const s = history.state; if (s) { S.tab = s.tab; set(s.at); } fromHash(); all(1); phone().scrollTo(0, ys[place()] || 0); });
 addEventListener('resize', () => { const k = $('#deck'); if (k?.offsetParent) { width = step(); k.scrollLeft = S.day * width; } });
 wide.addEventListener('change', () => all());
 try { history.scrollRestoration = 'manual'; } catch {}
 fromHash(1); all(1);
-// the staff side comes as a second small file, once this page is up. With a weak signal it asks again until it is there
-const more = () => { const e = document.createElement('script'); e.src = 'staff.js'; e.onerror = () => { e.remove(); setTimeout(more, 2000); }; document.body.append(e); };
+// the staff side comes as a second small file, once this page is up. With a weak signal it asks again until it is there. The number in its address changes with the file: an old copy in a phone's memory never meets a new page
+const more = () => { const e = document.createElement('script'); e.src = 'staff.js?v=1cdc9822'; e.onerror = () => { e.remove(); setTimeout(more, 2000); }; document.body.append(e); };
 S.screen === 'staff' ? more() : addEventListener('load', more);
 </script>
 <style>
