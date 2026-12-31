@@ -47,7 +47,7 @@ button{font:inherit;letter-spacing:inherit;color:inherit;background:none;border:
 .plant .run:not(.key){margin-top:16px}.plant h3{margin:22px 0 2px;font-size:16px;line-height:1.35}.list.flat{padding:0}
 .kinds{margin:14px 2px 0}.kinds table{--hair:#1e1a291a}
 /* how much of the government's sacks went back, and the line at 75 */
-.gauge{position:relative;height:16px;margin:18px 0 30px;border-radius:8px;background:#1e1a291a}.gauge i{display:block;width:var(--p);height:100%;border-radius:8px;background:var(--ink)}.gauge b{position:absolute;left:75%;top:-5px;bottom:-5px;width:3px;margin-left:-1px;border-radius:2px;background:var(--ink);box-shadow:0 0 0 2px var(--lav-card)}.gauge b::after{content:"75%";position:absolute;top:100%;left:50%;transform:translateX(-50%);font-size:13px;line-height:20px}
+.gauge{position:relative;height:16px;margin:18px 0 30px;border-radius:8px;background:#1e1a291a}.gauge i{display:block;width:var(--p);height:100%;border-radius:8px;background:var(--ink)}.gauge b{position:absolute;left:75%;top:-5px;bottom:-5px;width:3px;margin-left:-1px;border-radius:2px;background:var(--ink);box-shadow:0 0 0 2px var(--lav-card)}.gauge b::after{content:"75%";position:absolute;top:100%;left:50%;transform:translateX(-50%);font-size:13px;line-height:20px}.gauge.l60 b{left:60%}.gauge.l60 b::after{content:"60%"}
 .gang .dot+span{flex:1}.gang .amt{font-size:22px}.gang table{margin-top:10px}.gang>.soft{margin-top:8px}.open{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;min-height:48px;margin-bottom:-10px;padding-top:4px;border-top:1px solid var(--hair);font-weight:600;text-align:left}.even td:last-child{font-weight:inherit;letter-spacing:0}mark{padding:2px 7px;margin-right:-7px;border-radius:9px;background:var(--amber);color:var(--amber-ink)}
 .stamp{display:grid;gap:3px;padding:20px 16px;border:2px dashed #57478A;border-radius:22px;background:#fff;color:#57478A;text-align:center;font-weight:600}.stamp b{font-size:32px;line-height:1.2;letter-spacing:-.03em}
 /* 100 quintals: five parts side by side, and a mark where the mill's own rule expects rice and broken to end */
@@ -203,6 +203,16 @@ tbody tr{border-top:1px solid var(--hair)}td:last-child{font-weight:700;letter-s
 .foot{padding:12px 0 0;font-size:14px;line-height:1.5;color:var(--soft)}
 .note{padding:26px 34px 6px;font-size:14px;line-height:1.5;color:var(--soft);text-align:center;text-wrap:balance}
 
+/* six lots make one stack: one field for each place */
+.six{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}.six>*{display:grid;align-content:center;justify-items:center;min-height:64px;padding:6px 4px;border-radius:20px;background:var(--ground);color:var(--soft);font-size:13.5px;line-height:1.3;text-align:center}.six b{font-size:15.5px;color:var(--ink)}
+.six :is(.s1,.s2){background:var(--lav);color:var(--ink)}.six .s3{background:var(--lime);color:var(--ink)}.six .s4{background:var(--amber);color:var(--amber-ink)}
+/* a line that opens */
+summary{display:flex;align-items:center;gap:12px;min-height:54px;list-style:none;cursor:pointer}summary::-webkit-details-marker{display:none}summary b{flex:1;min-width:min-content;text-align:right;letter-spacing:-.02em;line-height:1.3}summary .ic{color:var(--soft);transition:rotate var(--move)}[open]>summary .ic{rotate:180deg}
+.fold{padding:0 16px 0 20px;border-radius:26px;background:var(--card)}.fold[open]{padding-bottom:14px}dialog .fold{margin-top:10px;background:var(--ground)}dialog .fold .shot{background:var(--card)}.fold h3{margin:16px 0 4px;font-size:16px}.fold table+table{margin-top:12px}.hd button.dot{width:46px;height:46px}.fold .shots{margin-top:12px}.folds{display:grid;gap:10px}:is(th,td) .soft{font-weight:500}#hits{margin-top:12px}
+/* any past day */
+.search{position:relative;display:block}.search .ic{position:absolute;left:21px;top:19px;color:var(--soft)}.search .field{padding-left:55px;-webkit-appearance:none;appearance:none}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:2px;padding:12px 8px;text-align:center}.cal small{font-size:13.5px;line-height:28px;color:var(--soft)}.cal>:is(button,span){position:relative;display:grid;place-items:center;height:46px;border-radius:23px;color:var(--soft)}.cal>button{background:var(--lav);color:var(--ink);font-weight:700;text-align:center}.cal [aria-pressed=true]{background:var(--dark);color:#fff}.cal i{position:absolute;bottom:5px;width:6px;height:6px;border-radius:3px;background:var(--amber-ink)}.cal [aria-pressed=true] i{background:#F0B95B}
+
 /* floating bar: the white bump and the dark circle slide to the open page */
 nav{overflow-x:clip;position:sticky;bottom:0;z-index:4;padding:9px 14px max(14px,env(safe-area-inset-bottom));pointer-events:none;background:linear-gradient(#f4f3f100 12%,#f4f3f1 72%)}
 .bar{position:relative;display:grid;grid-template-columns:repeat(5,1fr);height:58px;padding:0 1px;border-radius:29px;background:#fff;box-shadow:0 10px 28px -8px #2a214845;pointer-events:auto}
@@ -237,7 +247,7 @@ nav{overflow-x:clip;position:sticky;bottom:0;z-index:4;padding:9px 14px max(14px
 .after{padding:8px var(--side) 0}.after .pair{width:100%;margin:12px 0 0}.after .bubble{margin-top:0}.hint+table{margin-top:8px}.after .hint+.shots{margin-top:14px}.after .box,.after>:is(.stamp,.list):first-child{margin-top:14px}.after u{display:block;margin-top:9px;text-decoration:none;color:#4A5A00}
 .plain{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:46px;padding:0 13px;font-weight:600;color:var(--lav-ink)}.plain .ic{width:19px;height:19px}.plain.wide{width:100%;margin-top:22px;border-radius:23px;background:var(--ground)}
 .links{display:flex;flex-wrap:wrap;justify-content:center;gap:0 4px}
-#desk>.go{margin-top:22px}:is(.facts,.after)+.go{width:calc(100% - 2*var(--side));margin-inline:var(--side)}.box .go{width:100%;margin:16px 0 0}#send{position:sticky;bottom:14px;z-index:2;box-shadow:0 0 0 7px var(--ground)}
+#desk>.go{margin-top:22px}:is(.facts,.after,#desk>.sec)+.go{width:calc(100% - 2*var(--side));margin-inline:var(--side)}.box .go{width:100%;margin:16px 0 0}#send{position:sticky;bottom:14px;z-index:2;box-shadow:0 0 0 7px var(--ground)}
 
 /* ---------- Staff: the number screen ---------- */
 #typing{flex:1;min-height:0;display:flex;flex-direction:column}
@@ -317,7 +327,7 @@ dialog .go{width:100%;margin:18px 0 0}dialog h3{margin:20px 0 10px;font-size:16p
   .deck{--h:clamp(238px,calc(100vh - 510px),322px)}
 }
 /* two decimals need room: old folding phones, and phones set to the largest display size */
-@media(max-width:300px){:is(.stack,.after,dialog) .pair .num{font-size:19px}:is(.stack,.after,dialog) .pair:has(.gap)>.neck+span{padding-left:31px}table,thead th{font-size:13px}td,thead th{padding-left:5px}.kinds tr{display:grid;grid-template-columns:repeat(3,1fr)}.kinds thead td{display:none}.kinds tbody th{grid-column:1/-1;padding-bottom:0;border-bottom:0}#strip{gap:8px}#strip>:first-child{overflow:hidden;text-overflow:ellipsis}#strip button{flex:none}.gap{padding:0 6px;font-size:14px}.flow b{font-size:14px}.nil{gap:5px}.nil span{padding:0 9px}.row .lbl{font-size:14.5px}.row .unit{padding:0 5px;font-size:13px}.form.solo .v.tiny{font-size:27px}.flow span{font-size:12.5px}.wait{flex-wrap:wrap}}
+@media(max-width:300px){:is(.stack,.after,dialog) .pair .num{font-size:19px}:is(.stack,.after,dialog) .pair:has(.gap)>.neck+span{padding-left:31px}table,thead th{font-size:13px}td,thead th{padding-left:5px}.kinds tr{display:grid;grid-template-columns:repeat(3,1fr)}.kinds thead td{display:none}.kinds tbody th{grid-column:1/-1;padding-bottom:0;border-bottom:0}#strip{gap:8px}#strip>:first-child{overflow:hidden;text-overflow:ellipsis}#strip button{flex:none}.gap{padding:0 6px;font-size:14px}.flow b{font-size:14px}.nil{gap:5px}.nil span{padding:0 9px}.row .lbl{font-size:14.5px}.row .unit{padding:0 5px;font-size:13px}.form.solo .v.tiny{font-size:27px}.flow span{font-size:12.5px}.wait{flex-wrap:wrap}.six{gap:5px}.six>*{padding-inline:2px}}
 @media(max-width:389px){#family .brand span{display:none}}
 @media(max-width:345px){
   :root{--side:16px}h1{font-size:29px}.num{font-size:27px}h2{font-size:19px}
@@ -377,6 +387,9 @@ dialog .go{width:100%;margin:18px 0 0}dialog h3{margin:20px 0 10px;font-size:16p
   <symbol id="i-gang" viewBox="0 0 24 24"><circle cx="9" cy="8.300" r="3.400"/><path d="M2.700 19.500c.6-3.500 2.900-5.200 6.300-5.200s5.700 1.700 6.300 5.200M15.600 5.200a3.300 3.300 0 0 1 0 6.200M18 14.900c1.900.7 3 2.200 3.300 4.600"/></symbol>
   <symbol id="i-bags" viewBox="0 0 24 24"><rect x="3.500" y="5" width="17" height="4.700" rx="2.350"/><rect x="3.500" y="9.700" width="17" height="4.700" rx="2.350"/><rect x="3.500" y="14.400" width="17" height="4.700" rx="2.350"/></symbol>
   <symbol id="i-down" viewBox="0 0 24 24"><path d="M6.500 9.500 12 15l5.500-5.500"/></symbol>
+  <symbol id="i-find" viewBox="0 0 24 24"><circle cx="10.800" cy="10.800" r="6.300"/><path d="M15.500 15.500 20.300 20.300"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="4" y="5.500" width="16" height="15" rx="3"/><path d="M4 10h16M8.300 3.500v4M15.700 3.500v4"/></symbol>
+  <symbol id="i-even" viewBox="0 0 24 24"><path d="M5.500 9.200h13M5.500 14.800h13"/></symbol>
   <symbol id="s-machine" viewBox="0 0 26 12"><path d="M2 6h4.500M10.700 6h4.600M19.500 6H24"/></symbol>
   <symbol id="s-hand" viewBox="0 0 26 12"><path d="M2.500 10 6 2M10 10l3.500-8M17.500 10 21 2"/></symbol>
 </svg>
@@ -495,8 +508,9 @@ const W = {
   brought: ['Bought rice', 'खरीदा चावल'],
   bagCount: ['Bag count', 'बोरी संख्या'],
 
-  toolsSub: ['One page for each part of the mill', 'मिल के हर काम का एक पेज'], plantTool: ['Plant', 'प्लांट'], govTool: ['Government', 'सरकारी'], staffTool: ['People', 'लोग'], comesNext: ['Coming next in this sample', 'इस नमूने में आगे आएगा'],
-  nextTools: [['tick', ['Matching', 'मिलान'], ['Two people, two figures, one look', 'दो लोग, दो गिनती, एक नजर में मिलान']]], loading: ['One moment', 'एक पल'],
+  toolsSub: ['One page for each part of the mill', 'मिल के हर काम का एक पेज'], plantTool: ['Plant', 'प्लांट'], staffTool: ['People', 'लोग'], loading: ['One moment', 'एक पल'],
+  groups: [['Your check', 'आपकी जाँच'], ['Work in the mill', 'मिल का काम'], ['Government work', 'सरकारी काम'], ['Money', 'पैसा'], ['Store and building', 'स्टोर और निर्माण'], ['People', 'लोग']], matchTool: ['Matching', 'मिलान'], matchS: ['Two people, two figures, one look', 'दो लोग, दो गिनती, एक नजर में मिलान'], findTool: ['Any past day', 'कोई भी पुराना दिन'], findS: ['Find a truck, a lot or a voucher', 'गाड़ी, लॉट या वाउचर ढूँढ़ें'],
+  officeTool: ['Offices and dates', 'दफ्तर और तारीखें'], officeS: ['Who decides what, and what is due when', 'कौन क्या तय करता है, और कब क्या देना है'], spaceTill: x => [`the space there lasts until ${x[0]}`, `वहाँ की जगह ${x[1]} तक`],
 
   /* gate and weighbridge: two people, two lists */
   atGate: ['Guard\'s truck register', 'गार्ड का गाड़ी रजिस्टर'], carries: [['Paddy', 'धान'], ['Bought rice', 'खरीदा चावल'], ['Empty, to load', 'खाली, माल लेने'], ['Something else', 'कुछ और']], gateCame: a => [`came at ${a[0]}`, `${a[1]} आई`], noSlipYet: ['No slip yet', 'पर्ची बाकी'], noSlip: ['No slip', 'पर्ची नहीं'], noGate: ['Has a slip, but is not in the register', 'पर्ची है, पर रजिस्टर में नहीं'],
@@ -549,8 +563,8 @@ const W = {
   urgent: x => [`Urgent news, ${x[0]}`, `जरूरी खबर, ${x[1]}`], seen: ['Seen', 'देख लिया'], newsIs: [['A machine has broken down', 'मशीन खराब हो गई है'], ['There has been an accident', 'दुर्घटना हो गई है'], ['A lot has been rejected', 'एक लॉट रिजेक्ट हो गया है'], ['Officers have come to check', 'अधिकारी जाँच के लिए आए हैं'], ['Please call the mill', 'मिल में फोन करें']], qNews: ['What has happened? Is everyone all right?', 'क्या हुआ? सब ठीक हैं?'],
   countOff: n => [`The counts are ${f(n)} ${n === 1 ? 'bag' : 'bags'} apart`, `गिनती में ${f(n)} बोरी का फर्क है`], qCount: ['Why do the counts differ?', 'गिनती में फर्क क्यों है?'], powerUsed: ['Electricity used', 'बिजली लगी'], unitsN: x => [`${x} units`, `${x} यूनिट`],
   openAs: ['Whose page do you want to see?', 'किसका पेज देखना है?'],
-  roles: {family: ['Family', 'परिवार'], plant: ['Plant supervisor', 'प्लांट सुपरवाइजर'], foreman: ['Foreman', 'फोरमैन'], gate: ['Gate phone', 'गेट का फोन'], register: ['Weighbridge', 'कांटा पर्ची'], bagman: ['Bag in-\u2060charge', 'बारदाना इंचार्ज'], head: ['Head supervisor', 'हेड सुपरवाइजर'], cash: ['Accounts', 'हिसाब-किताब'], labdesk: ['Lab', 'लैब'], buyer: ['Buying', 'खरीदारी'], daily: ['Daily expenses', 'डेली खर्चा'], keeper: ['Store in-\u2060charge', 'स्टोर इंचार्ज'], site: ['Site in-\u2060charge', 'साइट इंचार्ज'], join: ['New person', 'नया व्यक्ति']},
-  does: {family: ['Reads the whole day on one page', 'एक पेज पर पूरा दिन'], plant: ['Old plant, day shift: cut, filled, stopped', 'पुराना प्लांट, डे शिफ्ट: कटाई, भराई, बंद'], foreman: ['Shift list, and things that are needed', 'शिफ्ट लिस्ट, और जो सामान चाहिए'], gate: ['Trucks and people, in and out', 'गाड़ी और लोग: कौन आया, कौन गया'], register: ['Slips of all trucks, with their weights', 'हर गाड़ी की पर्ची और वजन'], bagman: ['Printing, and sacks given back', 'छपाई, और वापस किए बोरे'], head: ['Counts, labour slips, evening account', 'गिनती, लेबर पर्ची, शाम का हिसाब'], cash: ['Bills, payments, cash count', 'बिल, भुगतान, नकद की गिनती'], labdesk: ['Three reports a day, a check of each lot', 'दिन में तीन रिपोर्ट, हर लॉट की जाँच'], buyer: ['Buys what is needed, sends it by bus', 'जो सामान चाहिए, खरीदकर भेजना'], daily: ['Writes a voucher for every expense', 'हर खर्च का वाउचर लिखना'], keeper: ['What comes in, what goes out, to whom', 'क्या आया, क्या गया, किसको दिया'], site: ['Fabricator, iron and civil work', 'फैब्रिकेटर, लोहा और सिविल काम'], join: ['Opens the link for the first time', 'पहली बार लिंक खोलने पर']}, ourW: ['Our weight', 'हमारा वजन'], thereW: ['Their weight', 'उनका वजन'], labourBook: ['Labour register', 'लेबर रजिस्टर'], eveCount: ['The count comes in the evening.', 'गिनती शाम को होती है।'], threeCounts: ['The three counts', 'तीनों गिनती'], agree: ['They agree', 'तीनों बराबर'], apart: n => [`${f(n)} apart`, `${f(n)} का फर्क`],
+  roles: {family: ['Family', 'परिवार'], plant: ['Plant supervisor', 'प्लांट सुपरवाइजर'], foreman: ['Foreman', 'फोरमैन'], gate: ['Gate phone', 'गेट का फोन'], register: ['Weighbridge', 'कांटा पर्ची'], bagman: ['Bag in-\u2060charge', 'बारदाना इंचार्ज'], head: ['Head supervisor', 'हेड सुपरवाइजर'], cash: ['Accounts', 'हिसाब-किताब'], labdesk: ['Lab', 'लैब'], buyer: ['Buying', 'खरीदारी'], daily: ['Daily expenses', 'डेली खर्चा'], keeper: ['Store in-\u2060charge', 'स्टोर इंचार्ज'], site: ['Site in-\u2060charge', 'साइट इंचार्ज'], govwork: ['Lot in-\u2060charge', 'लॉट इंचार्ज'], join: ['New person', 'नया व्यक्ति']},
+  does: {family: ['Reads the whole day on one page', 'एक पेज पर पूरा दिन'], plant: ['Old plant, day shift: cut, filled, stopped', 'पुराना प्लांट, डे शिफ्ट: कटाई, भराई, बंद'], foreman: ['Shift list, and things that are needed', 'शिफ्ट लिस्ट, और जो सामान चाहिए'], gate: ['Trucks and people, in and out', 'गाड़ी और लोग: कौन आया, कौन गया'], register: ['Slips of all trucks, with their weights', 'हर गाड़ी की पर्ची और वजन'], bagman: ['Printing, and sacks given back', 'छपाई, और वापस किए बोरे'], head: ['Counts, labour slips, evening account', 'गिनती, लेबर पर्ची, शाम का हिसाब'], cash: ['Bills, payments, cash count', 'बिल, भुगतान, नकद की गिनती'], labdesk: ['Three reports a day, a check of each lot', 'दिन में तीन रिपोर्ट, हर लॉट की जाँच'], buyer: ['Buys what is needed, sends it by bus', 'जो सामान चाहिए, खरीदकर भेजना'], daily: ['Writes a voucher for every expense', 'हर खर्च का वाउचर लिखना'], keeper: ['What comes in, what goes out, to whom', 'क्या आया, क्या गया, किसको दिया'], site: ['Fabricator, iron and civil work', 'फैब्रिकेटर, लोहा और सिविल काम'], govwork: ['Lots, FCI space, charges and dates', 'लॉट, FCI की जगह, चार्ज और तारीखें'], join: ['Opens the link for the first time', 'पहली बार लिंक खोलने पर']}, ourW: ['Our weight', 'हमारा वजन'], thereW: ['Their weight', 'उनका वजन'], labourBook: ['Labour register', 'लेबर रजिस्टर'], threeCounts: ['The three counts', 'तीनों गिनती'], eveCount: ['The count comes in the evening.', 'गिनती शाम को होती है।'], agree: ['They agree', 'तीनों बराबर'], apart: n => [`${f(n)} apart`, `${f(n)} का फर्क`],
 };
 
 /* ---------- Made-up week ---------- */
@@ -578,6 +592,7 @@ const D = [
 ];
 const TODAY = 6, STAFF = 14, LOT = 580, LOTS = 10, FIRST = 10, LAST = 31, T = D[TODAY], Y = D[TODAY - 1];   // ten lots, numbered from 10, are owed by day 31
 const GOV = {10: [0, 1, 2, 3, 5], 11: [1, 2, 3, 5], 12: [2, 3, 5], 13: [4]};                     // the days on which a lot was sent, weighed there, accepted, billed and paid
+const SPACE = {10: [-1, 900], 11: [0, 930], 12: [2, 690], 13: [4, 600], 14: [5, 660]}, dayTime = (k, m) => W.ofDay(whole(k + Math.floor(m / 1440)), at(m).map(x => x.replace(' ', '\u00a0'))), spaceEnd = k => dayTime(SPACE[k][0] + 3, SPACE[k][1]);   // day and minute FCI gave the space for a lot. It lasts 72 hours, and the lot must be accepted by then
 const there = {10: 29310, 11: 29336, 12: 29290};
 const DUE = [660, 900, 1140], LESS = [[3, 8], [0, 6], [0, 5]];                                       // the three lab reports are due at 11 am, 3 pm and 7 pm; how far each made-up one lies below the day's highest
 // Where the sample starts. rate: paise for one bag that is unloaded, cut, filled and stitched, loaded, for contractor A, B and C. owed: what they were still due. duty: supervisor, operator and contractor of the four shifts, and who does the trucks.
@@ -599,7 +614,7 @@ const BILLS = [
 const NOBILL = [{day: TODAY, no: 'MP00 1162', at: 27650}, {day: 4, no: 'MP00 1144', at: 21395, rice: 1}], EXTRA = [];                            // bought trucks still without a bill; other money that came in
 // in and out of each person on the last day, in minutes since midnight. ABSENT: who stays away first when fewer come
 const CREW = [[520, 1205], [530, 1170], [535, 1180], [545, 1130], [550, 1125], [570, 1140], [510, 1160], [515, 1165], [540, 1150], [525, 1050], [540, 1135], [560, 1145], [480, 0], [555, 1125]], ABSENT = [8, 11, 5, 13, 9, 10, 7, 6, 4, 3, 2, 1];
-const PEOPLE = [{t: W.people[0], lang: 0, money: 0}, {t: W.people[1], lang: 0, money: 0}, {t: W.people[2], lang: 0, money: 0}, {t: W.people[3], lang: 1, money: 1}, ...['head', 'foreman', 'plant', 'register', 'labdesk', 'bagman', 'cash', 'daily', 'buyer', 'keeper', 'site', 'gate'].map(r => ({t: W.roles[r], lang: 1, r}))];
+const PEOPLE = [{t: W.people[0], lang: 0, money: 0}, {t: W.people[1], lang: 0, money: 0}, {t: W.people[2], lang: 0, money: 0}, {t: W.people[3], lang: 1, money: 1}, ...['head', 'foreman', 'plant', 'register', 'labdesk', 'bagman', 'cash', 'daily', 'buyer', 'keeper', 'site', 'govwork', 'gate'].map(r => ({t: W.roles[r], lang: 1, r}))];
 let NEWS = null, GATE = null, GODOWN = '';                                                         // what the head supervisor and the gate phone send
 
 /* ---------- State and small helpers ---------- */
@@ -607,7 +622,7 @@ const S = {screen: 'family', tab: 'today', at: 'plant', lang: 0, day: TODAY, uni
 const still = matchMedia('(prefers-reduced-motion:reduce)'), wide = matchMedia('(min-width:900px) and (min-height:620px)');
 const $ = q => document.querySelector(q), $$ = q => [...document.querySelectorAll(q)];
 const t = x => typeof x === 'object' ? x[S.lang] : String(x);
-const h = x => t(x).replace(/₹/g, '<svg class="rs" role="img" aria-label="₹"><use href="#i-rs"/></svg>');   // the font has no rupee sign, so we draw it
+const h = x => t(x).replace(/([−+]?)₹([\d,.]*)/g, '<nobr>$1<svg class="rs" role="img" aria-label="₹"><use href="#i-rs"/></svg>$2</nobr>');   // the font has no rupee sign, so we draw it. It never stands alone at the end of a line
 const ic = n => `<svg class="ic ${n[1] === '-' && n[0] === 's' ? 'st' : ''}" aria-hidden="true"><use href="#${n[1] === '-' ? n : 'i-' + n}"/></svg>`;
 const dot = (n, c = '') => `<i class="dot ${c}">${ic(n)}</i>`;
 const say = (...x) => { const [a, b, ...c] = x.filter(v => v || v === 0); return `data-say="${[typeof a !== 'object' && b ? t(a) + ' ' + t(b) : [a, b].filter(Boolean).map(t).join('. '), ...c.map(t)].join('. ')}"`; };   // a figure is read together with its words
@@ -745,7 +760,7 @@ function look(i) {
     ...d.civil.filter(overClaim).map(c => ({i: 'beam', t: W.claimOff(W.civils[c[0]], f(c[1] / 100), f(taped(c) / 100)), s: W.feet[CIVIL[c[0]][0]], q: W.qClaim(W.civils[c[0]])})),
     i === TODAY && ready(i) < nightUse(i) && {i: 'bags', t: W.printShort(ready(i)), s: W.nightUsed(nightUse(i)), q: W.qPrint, next: 1},
     ...late.map(r => ({i: 'lab', t: W.noReport(r), s: W.notYet, q: W.qReport(r), no: 1})),
-    d.late && !left(d, 'lot', d.late) && {i: 'sack', t: W.lotStayed(d.late), s: W.noTruck, q: W.qLot(d.late), no: 1},
+    d.late && !left(d, 'lot', d.late) && {i: 'sack', t: W.lotStayed(d.late), s: words2(W.noTruck, SPACE[d.late] && W.spaceTill(spaceEnd(d.late))), q: W.qLot(d.late), no: 1},
     d.noHusk && !left(d, 'w', 'husk') && {i: 'clock', t: W.noHusk, s: W.notYet, q: W.qHusk, no: 1},
     ...d.off ? [] : overdue(i).map(w => ({i: 'bus', t: W.notHere(nameOf(w)), s: W.paidOn(short(w.paid[0])), q: W.qWhere(nameOf(w)), no: 1})),
     i < TODAY && !d.off && !d.till && {i: 'money', t: W.noTill, s: W.notYet, q: W.qTill, no: 1},
@@ -787,7 +802,7 @@ D.forEach((d, i) => { d.vouch = d.vouch.map(([a, on, who, bill = 0]) => ({a, on,
 // box, buyer: cash in the box and with the buyer when the sample starts. stage: how far each part was. pace: how much of the frame was done after each working day before that, in percent. iron: given, back and scrap of each size, left: the count before the sample. paid: to the civil contractor
 Object.assign(BASE, {box: 8400, buyer: 1150, stage: [4, 2, 1, 1, 0, 0, 2], pace: [1, 3, 5, 7.5, 9.5, 11, 13, 15, 17, 19.5, 21, 24, 26, 28.5, 30.9], iron: [[10370, 610, 0], [21960, 0, 310], [20740, 0, 240], [21960, 0, 0], [4880, 0, 0], [1000, 0, 35]], left: [960, 21640, 1890, 8760, 4880, 415], paid: 520000});
 
-const nameOf = w => w.t || W.things[w.x], busAt = w => W.ofDay(whole(w.bus[0] + Math.floor(w.bus[3] / 1440)), at(w.bus[3]).map(x => x.replace(' ', '\u00a0')));   // when the bus with it is due
+const nameOf = w => w.t || W.things[w.x], busAt = w => dayTime(w.bus[0], w.bus[3]);   // when the bus with it is due
 /* what was asked for: asked (0), paid (1), on the bus (2), arrived (3), as it stood on the evening of day i */
 const reached = (w, i) => w.came?.[0] <= i ? 3 : w.bus?.[0] <= i ? 2 : w.paid?.[0] <= i ? 1 : 0, wanted = i => WANT.filter(w => w.ask[0] <= i && reached(w, i) < 3), overdue = i => wanted(i).filter(w => w.paid?.[0] < i);
 /* daily expenses: what the buyer paid makes a voucher by itself, so nobody types it twice */
@@ -888,16 +903,20 @@ const page = {
       + sec(W.costTool, list([row({i: 'bill', t: W.vouchersN(D[i].vouch.length + boughtOn(i).length), fig: rs(daySpent(i)), go: 'data-go="expenses"'}), row({i: 'person', t: W.withBuyer, fig: rs(withBuyer(i)), go: 'data-go="expenses"'})]))
       + sec(W.got, list(inc.length ? inc.map(x => row({i: 'sack', t: x.t, s: short(x.day), fig: rs(x.a)})) : [row({i: 'money', t: W.noneGot})])) + (out.length ? sec(W.spentHead, list(out.map(x => row(x)))) : '');
   },
-  tools(i) {
-    const d = D[i], n = came(i), go = (x, icon, name, now) => row({i: icon, t: name, s: now, go: `data-go="${x}"`}, ic('go'));
-    return head(W.toolsSub, W.tabs.tools) + `<div class="sec" style="padding-top:16px">${list([
-      go('plants', 'mill', W.plantTool, d.off ? W.off : bothRan(i)), go('trucks', 'truck', W.tabs.trucks, W.trucksIn(d.trucks.length)), go('stock', 'sack', W.tabs.stock, W.workHead(daysLeft(i))),
-      go('money', 'money', W.tabs.money, W.payHead(add(unpaidOn(i).map(b => leftOf(b, i))))), go('labour', 'gang', W.labourTool, W.payHead(owedAll(i))), go('bags', 'bags', W.sackTool, W.sackHead(sacks(i).pc)), go('lots', 'hall', W.govTool, W.owedHead(LOTS - sentBy(i))), go('lab', 'lab', W.roles.labdesk, d.off ? W.off : W.labHead(pc(lab(d).v[9]))),
-      go('expenses', 'bill', W.costTool, W.spentDay(daySpent(i))), go('store', 'box', W.storeTool, W.lowHead(store(i).low.length)), go('works', 'beam', W.workTool, W.frameHead(Math.floor(frame(i)))),
-      go('duty', 'grid', W.dutyTool, W.dutyS), go('who', 'person', W.staffTool, n == null ? W.noPeople : W.whoHead(n, STAFF)), go('people', 'sun', W.canOpen, W.canHead(PEOPLE.filter(p => !p.r).length))])}</div>` + sec(W.comesNext, list(W.nextTools.map(([icon, name, what]) => row({i: icon, t: name, s: what}, '', ''))));
-  },
+  tools: i => head(W.toolsSub, W.tabs.tools) + [checkRows(), ...toolRows(i)].map((l, k) => sec(W.groups[k], list(l))).join(''),
 };
-const LATER = ['plants', 'lots', 'who', 'lab', 'people', 'labour', 'bags', 'duty', 'expenses', 'store', 'works']; for (const x of LATER) page[x] = () => head(W.toolsSub, W.loading);           // these come with the second file, a moment after this one
+const goRow = (x, icon, name, now) => row({i: icon, t: name, s: now, go: `data-go="${x}"`}, ic('go')), checkRows = () => [goRow('match', 'even', W.matchTool, W.matchS), goRow('find', 'cal', W.findTool, W.findS)];
+function toolRows(i, day) {   // every tool in its group, and how it stood on the evening of day i. day: only what differs from day to day
+  const d = D[i], n = came(i);
+  return [
+    [goRow('plants', 'mill', W.plantTool, d.off ? W.off : bothRan(i)), goRow('trucks', 'truck', W.tabs.trucks, W.trucksIn(d.trucks.length)), goRow('stock', 'sack', W.tabs.stock, W.workHead(daysLeft(i))), goRow('bags', 'bags', W.sackTool, W.sackHead(sacks(i).pc)), goRow('labour', 'gang', W.labourTool, W.payHead(owedAll(i))), goRow('lab', 'lab', W.roles.labdesk, d.off ? W.off : W.labHead(pc(lab(d).v[9])))],
+    [goRow('lots', 'hall', W.govLots, W.owedHead(LOTS - sentBy(i))), !day && goRow('offices', 'chat', W.officeTool, W.officeS)],
+    [goRow('money', 'money', W.tabs.money, W.payHead(add(unpaidOn(i).map(b => leftOf(b, i))))), goRow('expenses', 'bill', W.costTool, W.spentDay(daySpent(i)))],
+    [goRow('store', 'box', W.storeTool, W.lowHead(store(i).low.length)), goRow('works', 'beam', W.workTool, W.frameHead(Math.floor(frame(i))))],
+    [goRow('duty', 'grid', W.dutyTool, W.dutyS), goRow('who', 'person', W.staffTool, n == null ? W.noPeople : W.whoHead(n, STAFF)), !day && goRow('people', 'sun', W.canOpen, W.canHead(PEOPLE.filter(p => !p.r).length))],
+  ].map(l => l.filter(Boolean));
+}
+const LATER = ['plants', 'lots', 'who', 'lab', 'people', 'labour', 'bags', 'duty', 'expenses', 'store', 'works', 'match', 'find', 'offices']; for (const x of LATER) page[x] = () => head(W.toolsSub, W.loading);           // these come with the second file, a moment after this one
 function sums(i) {   // the stock page's figures: large in the chosen unit, small in the other
   const u = S.unit, s = stock(i, u), o = stock(i, 1 - u), n = [f, q][u], m = [f, q][1 - u], bags = stock(i).rice[3], lots = Math.floor(bags / LOT), over = bags % LOT, owe = LOTS - sentBy(i);
   const both = p => two(n(s[p][3]), W.units[u], W.units[1 - u].map(x => m(o[p][3]) + ' ' + x)), sign = (c, x) => (x ? c : '') + n(x);
@@ -939,6 +958,7 @@ function rest(i) {
     ${d.off ? '' : tile('data-go="lab"', 'lab', say(W.labHead(pc(fin)), fin > 250 ? W.beyond : W.within), two(pc(fin) + '%', W.inFinal) + chip(fin > 250 ? W.beyond : W.within, fin > 250))}</div><div style="height:12px"></div>${list([!d.off && row({i: 'bill', t: W.costTool, s: W.vouchersN(d.vouch.length + boughtOn(i).length), fig: rs(daySpent(i)), go: 'data-go="expenses"'}), row({i: 'box', t: W.storeTool, s: W.lowHead(low), go: 'data-go="store"'}, ic('go'), low ? 'amber' : 'lav'),
       row({i: 'beam', t: W.workTool, s: words2(W.frameHead(Math.floor(frame(i))), slow && W.lateBy(slow)), go: 'data-go="works"'}, ic('go'), slow ? 'amber' : 'lav')].filter(Boolean))}`)
   + sec(W.missed, list(not.length ? not.map(lookRow) : [row({i: 'tick', t: W.nothing}, '', 'lime')], askBtn()))
+  + `<div class="sec" style="padding-top:12px">${list(checkRows())}</div>`
   + `<div class="sec"><div class="card week"><div class="hd"><h2>${t(W.week)}</h2><span class="soft">${t(W.weekOf)}</span></div><div class="bars">${D.map((x, k) => `<button data-day="${k}" aria-pressed="${k === i}" aria-label="${t(weekday(k))}, ${t(W.cut(cutOf(x)))}"><small>${f(cutOf(x))}</small><span class="${x.shut ? '' : 'open'}"><i style="--h:${(cutOf(x) / top).toFixed(3)};--n:${k}"></i></span>${t(date(k, {weekday: 'short'}))}</button>`).join('')}</div><p class="foot">${t(W.striped)}</p></div></div>`
   + `<div class="sec" style="padding-top:12px"><button class="card money" data-go="money"><span class="hd" ${say(W.toPay, rs(sum), W.bills(due.length, paidOn(i)))}><span><span class="soft">${t(W.toPay)}</span><span class="num">${h(rs(sum))}</span><span class="soft">${t(W.bills(due.length, paidOn(i)))}</span></span>${dot('out', 'lime')}</span>${lotCaps(paidOn(i), 0, paidOn(i) + due.length)}
     <span class="got" ${say(gotT, got && rs(got))}>${dot('money')}<span><span class="lbl">${t(gotT)}</span>${got && inc.length < 2 ? `<span class="soft">${t(W.got)}</span>` : ''}</span>${got ? amt(got) : ''}</span></button></div>`
@@ -960,7 +980,7 @@ const step = () => { const c = $('#deck').children; return c[1].offsetLeft - c[0
 let width = 1, aim = null;
 function draw(fresh) {   // the open page, from scratch
   if (!inView('family')) return;
-  const v = $('#view'), i = Math.min(S.day, TODAY), sub = !W.tabs[S.tab];
+  const v = $('#view'), i = Math.min(S.day, TODAY), from = history.state?.from, sub = !W.tabs[S.tab] || !!page[from] && !W.tabs[from];   // sub: there is a page to go back to
   v.innerHTML = page[S.tab](i); $('#family .brand').hidden = sub; $('#up').hidden = !sub;
   if (S.tab === 'today') { drawDay(); const k = $('#deck'); width = step(); k.scrollLeft = S.day * width; k.addEventListener('scroll', swiped, {passive: true}); v.classList.toggle('grow', !!fresh); }
   bar();
@@ -998,7 +1018,7 @@ async function listen() {
   if (talking) { hush(); return bar(); }
   const sp = self.speechSynthesis, code = S.lang ? 'hi' : 'en', all = sp ? sp.getVoices() : [], indian = all.filter(v => v.lang.replace('_', '-') === code + '-IN');
   const voice = indian.find(v => /tara|veena|isha|lekha|kiyara|neerja|swara|heera|kalpana|female/i.test(v.name)) || indian[0] || all.find(v => v.lang.startsWith(code));   // a woman's voice, if the phone has one
-  const els = $$('#view [data-say]').filter(e => !e.matches('.day') || +e.dataset.i === S.day), names = els.map(e => clip(e.dataset.say));
+  const els = $$('#view [data-say]').filter(e => (!e.matches('.day') || +e.dataset.i === S.day) && !e.closest('details:not([open])>:not(summary)')), names = els.map(e => clip(e.dataset.say));
   let hers = /^http/.test(location.protocol) && names.every(n => CLIPS.has(n));
   if (!hers && (!sp || (all.length && !voice))) return toast(W.noVoice);
   hush(); talking = true; bar();
@@ -1020,7 +1040,7 @@ async function listen() {
   hush(); bar();
 }
 /* ---------- The staff side, as far as the family side has to know it. The rest comes with staff.js ---------- */
-const ROLE = {plant: {i: 'mill', l: ['stop', 'cut', 'fill', 'meter', 'set', 'rerun', 'hand']}, foreman: {i: 'grid', l: ['shift', 'need', 'landed']}, gate: {i: 'clock', l: ['gatein']}, register: {i: 'truck', l: ['truckin', 'ricein', 'truckout', 'reach']}, bagman: {i: 'bags', l: ['print', 'giveback']}, head: {i: 'person', l: ['count', 'slip', 'govt', 'close', 'news']}, cash: {i: 'money', l: ['bill', 'pay', 'got', 'spent', 'tobuyer', 'evecash']}, labdesk: {i: 'lab', l: ['morning', 'noon', 'evening', 'lotcheck']}, buyer: {i: 'bus', l: ['buy', 'bus']}, daily: {i: 'bill', l: ['voucher']}, keeper: {i: 'box', l: ['ask', 'arrive', 'sout', 'sback', 'scount']}, site: {i: 'beam', l: ['fab', 'civil', 'iron', 'ironcount']}, join: {i: 'person', l: []}};
+const ROLE = {plant: {i: 'mill', l: ['stop', 'cut', 'fill', 'meter', 'set', 'rerun', 'hand']}, foreman: {i: 'grid', l: ['shift', 'need', 'landed']}, gate: {i: 'clock', l: ['gatein']}, register: {i: 'truck', l: ['truckin', 'ricein', 'truckout', 'reach']}, bagman: {i: 'bags', l: ['print', 'giveback']}, head: {i: 'person', l: ['count', 'slip', 'close', 'news']}, cash: {i: 'money', l: ['bill', 'pay', 'got', 'spent', 'tobuyer', 'evecash']}, labdesk: {i: 'lab', l: ['morning', 'noon', 'evening', 'lotcheck']}, buyer: {i: 'bus', l: ['buy', 'bus']}, daily: {i: 'bill', l: ['voucher']}, keeper: {i: 'box', l: ['ask', 'arrive', 'sout', 'sback', 'scount']}, site: {i: 'beam', l: ['fab', 'civil', 'iron', 'ironcount']}, govwork: {i: 'hall', l: ['govt', 'space', 'charge', 'dates']}, join: {i: 'person', l: []}};
 const roleOf = x => Object.keys(ROLE).find(r => r === x || ROLE[r].l.includes(x));
 const ENTRY = {}, SHEET = {}, FACT = {};
 let E, desk = () => 0;
@@ -1029,6 +1049,8 @@ let E, desk = () => 0;
 /* ---------- Sheets ---------- */
 let FORM = {};   // what is being filled in on an open sheet
 const counts3 = (cut, [a, b]) => `<div class="flow three">${[[cut, W.roles.plant], [a, W.labourBook], [b, W.empty]].map(([n, x]) => `<span><b>${n == null ? '–' : f(n)}</b>${t(x)}</span>`).join('')}</div>`;
+// what goes out on WhatsApp: always in Hindi, with its meaning below for those who read English
+const bubble = (q, gets = W.askGets) => `<p class="msg">${t(gets)}</p><p class="bubble" lang="hi">${q[1]}</p>${S.lang ? '' : `<p class="msg">${W.means(q[0])[0]}</p>`}${goBtn(W.send, 'data-act="send"')}`;
 function sheet(kind, pick = 0, host = '#family') {
   const i = Math.min(S.day, TODAY), d = D[i], s = stock(i), el = $('#sheet');
   const own = {
@@ -1037,8 +1059,7 @@ function sheet(kind, pick = 0, host = '#family') {
       + (d.off ? '' : `<div class="line" style="margin-top:22px"><h2>${t(W.threeCounts)}</h2>${c ? chip(n ? W.apart(n) : W.agree, n) : ''}</div>${c ? counts3(cutOf(d), c) : `<p class="soft" style="margin:-8px 0 24px">${t(W.eveCount)}</p>`}`)
       + `<h2>${t(W.filled)}</h2><ul class="made">${MADE.filter(p => made(d, p)).map(p => `<li><span>${t(W[p])}<b>${f(made(d, p))}</b></span><span class="caps"><i class="part" style="--p:${Math.max(made(d, p) / Math.max(...MADE.map(x => made(d, x))) * 100, 3).toFixed()}%"></i></span></li>`).join('')}</ul>${d.units ? fact(W.powerUsed, W.unitsN(f(d.units))) : ''}<p class="foot">${t(W.typedBy)}</p>`]; },
     ask: () => { const now = i === TODAY, x = now && standing()[0], o = [...look(i), x && {id: 'stand', i: 'stop', t: W.stands(W.plants[x[0]], at(x[1])), q: W.qStand(W.plants[x[0]])}, NEWS && now && {id: 'news', i: 'bang', t: W.newsIs[NEWS.k], q: W.qNews}, {i: 'chat', t: W.general, q: W.qGeneral(now)}].filter(Boolean), n = Math.max(+pick >= 0 ? +pick : o.findIndex(l => l.id === pick), 0), q = o[n].q;
-      return [W.askTitle, `<div class="pick">${o.map((l, k) => `<button data-ask="${k}" aria-pressed="${k === n}">${dot(l.i, l.t === W.general ? 'lav' : 'amber')}<span>${h(l.t)}</span></button>`).join('')}</div>
-        <p class="msg">${t(W.askGets)}</p><p class="bubble" lang="hi">${q[1]}</p>${S.lang ? '' : `<p class="msg">${W.means(q[0])[0]}</p>`}${goBtn(W.send, 'data-act="send"')}`]; },
+      return [W.askTitle, `<div class="pick">${o.map((l, k) => `<button data-ask="${k}" aria-pressed="${k === n}">${dot(l.i, l.t === W.general ? 'lav' : 'amber')}<span>${h(l.t)}</span></button>`).join('')}</div>${bubble(q)}`]; },
     truck: () => { const v = d.trucks[pick], x = v[3] || {}, no = plate(i, pick), slip = (k, empty) => x.at ? null : [no, q(v[k] + empty), q(empty), q(v[k])];
       return [[no, no], `<div class="shots">${shot(W.slipOf, x.p1, slip(1, 11040))}${shot(W.slipOur, x.p2, slip(2, 11065))}</div>` + pair([two(q(v[1]), W.sender), ''], [two(q(v[2]), W.mill), ''], gapMark(v))
         + fact(W.bagCount, f(v[0])) + fact(W.oneBag, W.kgs(one(v[2] / v[0]))) + fact(W.cameFrom, W.from[from(i, pick)]) + (x.order ? fact(W.orderNo, x.order) : '')
@@ -1087,11 +1108,11 @@ function fromHash(first) {   // #today-en, #truckin-hi. The language counts on t
   const [x, l] = location.hash.slice(1).split('-'); set({staff: 'plant', truck: 'truckin'}[x] || x);
   if (l && (first || !history.state)) S.lang = +(l === 'hi');
 }
-function go(x) {
+function go(x, from = place()) {   // from: where the arrow leads back to. The bar at the bottom starts afresh
   if ($('#sheet').open) $('#sheet').close();
   const was = place(); if (x === was) return phone().scrollTo(gently());
   hush(); ys[was] = phone().scrollTop; set(x); if (ENTRY[x]?.many && E.stage === 'done') act.another(1);   // opened from a list: a new one. On the way back: the one just sent
-  try { history.pushState(both({from: was}), '', link()); } catch {}
+  try { history.pushState(both({from}), '', link()); } catch {}
   words(); S.screen === 'family' ? draw(1) : desk(1); top0();
   const v = $('#view'); v.classList.remove('in'); if (S.screen === 'family') { void v.offsetWidth; v.classList.add('in'); }
 }
@@ -1099,7 +1120,7 @@ const back = x => history.state?.from === x ? history.back() : go(x);
 
 /* What the taps change */
 const act = {
-  listen, send: () => toast(W.notSent), close: () => $('#sheet').close(), roles: b => sheet('roles', 0, b.id === 'who' ? '#staff' : '#family'), up: () => W.tabs[history.state?.from] ? history.back() : go('today'),
+  listen, send: () => toast(W.notSent), close: () => $('#sheet').close(), roles: b => sheet('roles', 0, b.id === 'who' ? '#staff' : '#family'), up: () => page[history.state?.from] ? history.back() : go('today', 'today'),
   seen: () => { NEWS = null; drawDay(); }, undo: () => { $('#toast').classList.remove('on'); undone(); },
 };
 document.addEventListener('click', e => {
@@ -1110,7 +1131,7 @@ document.addEventListener('click', e => {
   if (x.lang) { if (+x.lang !== S.lang) { hush(); S.lang = +x.lang; all(); fade(...$$('#view,#desk,.form,.pad,#typing .hello')); } }
   else if (x.day) { goDay(+x.day); if (b.closest('.bars')) phone('family').scrollTo(gently()); }
   else if (x.open) { const c = b.closest('.day'); if (c && +c.dataset.i !== S.day) return goDay(+c.dataset.i); sheet(x.open, +x.n || 0, b.closest('#staff') ? '#staff' : '#family'); }
-  else if (x.go) go(x.go);
+  else if (x.go) go(x.go, b.closest('#bar') ? 'today' : undefined);
   else if (x.ask) sheet('ask', x.ask);
   else if (x.act) act[x.act](b);
   else if (x.unit) setUnit(+x.unit);
@@ -1131,7 +1152,7 @@ wide.addEventListener('change', () => all());
 try { history.scrollRestoration = 'manual'; } catch {}
 fromHash(1); all(1);
 // the staff side comes as a second small file, once this page is up. With a weak signal it asks again until it is there. The number in its address changes with the file: an old copy in a phone's memory never meets a new page
-const more = () => { const e = document.createElement('script'); e.src = 'staff.js?v=1cdc9822'; e.onerror = () => { e.remove(); setTimeout(more, 2000); }; document.body.append(e); };
+const more = () => { const e = document.createElement('script'); e.src = 'staff.js?v=45b3000d'; e.onerror = () => { e.remove(); setTimeout(more, 2000); }; document.body.append(e); };
 S.screen === 'staff' ? more() : addEventListener('load', more);
 </script>
 <style>
